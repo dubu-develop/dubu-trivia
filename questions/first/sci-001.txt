@@ -7,4 +7,3 @@ why: Mitochondria have their own small loop of DNA, a leftover from when they we
 source: NHGRI: Mitochondria | https://www.genome.gov/genetics-glossary/Mitochondria
 source: NHGRI: Mitochondrial DNA | https://www.genome.gov/genetics-glossary/Mitochondrial-DNA
 source: Wikipedia: Mitochondrial DNA | https://en.wikipedia.org/wiki/Mitochondrial_DNA
-# lock trial
