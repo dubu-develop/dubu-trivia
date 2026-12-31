@@ -1,0 +1,7 @@
+question: From which country does the gamelan orchestra come?
+answer: Indonesia
+wrong: Thailand
+wrong: Philippines
+wrong: India
+why: It is made up mostly of percussion, such as gongs, xylophones and drums.
+source: Merriam-Webster | https://www.merriam-webster.com/dictionary/gamelan

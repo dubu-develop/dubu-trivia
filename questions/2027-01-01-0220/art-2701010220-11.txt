@@ -1,0 +1,7 @@
+question: Which Danish architect designed the Sydney Opera House?
+answer: Jørn Utzon
+wrong: Arne Jacobsen
+wrong: Henning Larsen
+wrong: Bjarke Ingels
+why: The twelve drawings reached Sydney in December 1956, shortly before the competition closed, and were entry number 218.
+source: Sydney Opera House | https://www.sydneyoperahouse.com/our-story/jorn-utzon

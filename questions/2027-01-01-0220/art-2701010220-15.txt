@@ -1,0 +1,7 @@
+question: Who painted the Arnolfini Portrait, with its convex mirror on the back wall?
+answer: Jan van Eyck
+wrong: Hieronymus Bosch
+wrong: Pieter Bruegel the Elder
+wrong: Rogier van der Weyden
+why: The mirror shows two men coming into the room. The painter signed the picture on the wall just above it.
+source: National Gallery, London | https://www.nationalgallery.org.uk/paintings/jan-van-eyck-the-arnolfini-portrait

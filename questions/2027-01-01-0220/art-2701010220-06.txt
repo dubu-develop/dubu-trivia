@@ -1,0 +1,7 @@
+question: From which country is the playwright Wole Soyinka, winner of a Nobel Prize in 1986?
+answer: Nigeria
+wrong: Ghana
+wrong: Senegal
+wrong: Kenya
+why: Soyinka writes in English, but the plays draw on the legends and traditions of Yoruba culture.
+source: The Nobel Prize | https://www.nobelprize.org/prizes/literature/1986/soyinka/facts/

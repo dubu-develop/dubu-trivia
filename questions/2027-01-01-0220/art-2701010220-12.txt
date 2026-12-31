@@ -1,0 +1,7 @@
+question: Which architect spent his last twelve years working only on the Sagrada Família in Barcelona?
+answer: Antoni Gaudí
+wrong: Santiago Calatrava
+wrong: Lluís Domènech i Montaner
+wrong: Josep Puig i Cadafalch
+why: He died in 1926 after a tram hit him, and is buried in the crypt of the church. He worked with models more than with floor plans.
+source: Sagrada Família | https://sagradafamilia.org/en/antoni-gaudi

@@ -1,0 +1,7 @@
+question: Which art movement did Pablo Picasso and Georges Braque start around 1907?
+answer: Cubism
+wrong: Futurism
+wrong: Fauvism
+wrong: Expressionism
+why: The name seems to go back to the critic Louis Vauxcelles, who said in 1908 that Braque reduced everything to geometric outlines.
+source: Tate | https://www.tate.org.uk/art/art-terms/c/cubism

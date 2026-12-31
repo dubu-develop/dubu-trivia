@@ -1,0 +1,7 @@
+question: In which city did the novelist Naguib Mahfouz set many of his stories?
+answer: Cairo
+wrong: Beirut
+wrong: Baghdad
+wrong: Damascus
+why: It was the author's home town. Mahfouz wrote more than 30 novels and won the Nobel Prize in Literature in 1988.
+source: The Nobel Prize | https://www.nobelprize.org/prizes/literature/1988/mahfouz/facts/

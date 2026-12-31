@@ -1,0 +1,7 @@
+question: Which short form of Japanese poem did Bashō turn into a highly refined art in the 17th century?
+answer: Haiku
+wrong: Tanka
+wrong: Senryu
+wrong: Choka
+why: The form became known by this name only in the 19th century. In English it usually has lines of five, seven and five syllables.
+source: Merriam-Webster | https://www.merriam-webster.com/dictionary/haiku

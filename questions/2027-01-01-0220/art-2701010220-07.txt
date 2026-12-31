@@ -1,0 +1,7 @@
+question: Which singer won the Nobel Prize in Literature in 2016?
+answer: Bob Dylan
+wrong: Leonard Cohen
+wrong: Joni Mitchell
+wrong: Paul Simon
+why: The prize honoured new poetic expressions within the American song tradition. The winner was born Robert Zimmerman.
+source: The Nobel Prize | https://www.nobelprize.org/prizes/literature/2016/dylan/facts/

@@ -1,0 +1,7 @@
+question: Which poet did Auguste Rodin's sculpture The Thinker first represent?
+answer: Dante
+wrong: Homer
+wrong: Virgil
+wrong: Petrarch
+why: The figure was designed in 1880 to sit at the top of The Gates of Hell, looking down on the damned.
+source: Musée Rodin | https://www.musee-rodin.fr/en/musee/collections/oeuvres/thinker

@@ -1,0 +1,8 @@
+question: Which novel has the subtitle “The Modern Prometheus”?
+answer: Frankenstein
+wrong: Dracula
+wrong: The Time Machine
+wrong: The Invisible Man
+why: Mary Shelley's title points to Greek myth: in some versions, the Titan Prometheus modelled humans from clay.
+source: Project Gutenberg | https://www.gutenberg.org/ebooks/84
+source: Merriam-Webster | https://www.merriam-webster.com/dictionary/Promethean

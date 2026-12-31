@@ -1,0 +1,8 @@
+question: How many strings does a standard violin have?
+answer: Four
+wrong: Three
+wrong: Five
+wrong: Six
+why: They are tuned a fifth apart. The fingerboard has no frets, and the bridge that carries the strings is curved.
+source: Merriam-Webster | https://www.merriam-webster.com/dictionary/violin
+source: American Heritage Dictionary | https://www.ahdictionary.com/word/search.html?q=violin

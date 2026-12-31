@@ -1,0 +1,8 @@
+question: On what does an artist paint a true fresco?
+answer: Wet plaster
+wrong: Dry wood
+wrong: Stretched canvas
+wrong: Polished stone
+why: The paint becomes part of the wall itself. The Italian word “fresco” means fresh.
+source: Tate | https://www.tate.org.uk/art/art-terms/f/fresco
+source: Merriam-Webster | https://www.merriam-webster.com/dictionary/fresco

@@ -1,0 +1,7 @@
+question: In which museum does the Mona Lisa hang?
+answer: The Louvre
+wrong: The Prado
+wrong: The Uffizi
+wrong: The Hermitage
+why: King François I of France bought the painting in 1518. It has hung in the museum's largest room, the Salle des États, since 1966.
+source: Louvre | https://www.louvre.fr/en/explore/the-palace/from-the-mona-lisa-to-the-wedding-feast-at-cana

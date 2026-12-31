@@ -1,0 +1,7 @@
+question: Which artist exhibited a urinal under the title Fountain in 1917?
+answer: Marcel Duchamp
+wrong: Man Ray
+wrong: Joan Miró
+wrong: René Magritte
+why: Duchamp called such works made from everyday objects “readymades”. Another one was a snow shovel.
+source: Tate | https://www.tate.org.uk/art/art-terms/r/readymade

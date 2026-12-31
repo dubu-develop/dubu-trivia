@@ -1,0 +1,7 @@
+question: Which painter developed pointillism, the technique of painting with tiny dots?
+answer: Georges Seurat
+wrong: Edgar Degas
+wrong: Paul Cézanne
+wrong: Henri Matisse
+why: The dots are pure colours set side by side. From a distance the eye is meant to blend them into solid areas.
+source: National Gallery, London | https://www.nationalgallery.org.uk/paintings/glossary/pointillist
