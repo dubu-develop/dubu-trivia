@@ -1,0 +1,23 @@
+{
+  "question": 200,
+  "answer": 80,
+  "wrong": 80,
+  "why": 300,
+  "source": 60,
+  "url": 500,
+  "sources": 3,
+  "file": 8192,
+  "folder": 100,
+  "candidates": 25,
+  "recent": 100,
+  "matches": 5,
+  "share": 60,
+  "letters": 4,
+  "skip": [
+    "what", "when", "where", "which", "whose", "many", "much", "does", "have", "were", "this", "that",
+    "these", "those", "with", "from", "into", "called", "known", "name", "named", "following"
+  ],
+  "path": 100,
+  "problems": 3,
+  "lines": 1000
+}
