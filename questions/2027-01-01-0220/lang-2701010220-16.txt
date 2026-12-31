@@ -1,0 +1,8 @@
+question: What is the name of the character “&”?
+answer: Ampersand
+wrong: Asterisk
+wrong: Octothorpe
+wrong: Ampère sign
+why: The name is a slurred form of “and per se and”, a phrase that once followed Z in lists of the letters.
+source: Merriam-Webster | https://www.merriam-webster.com/dictionary/ampersand
+source: American Heritage Dictionary | https://www.ahdictionary.com/word/search.html?q=ampersand

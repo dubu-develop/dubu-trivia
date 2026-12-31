@@ -1,0 +1,8 @@
+question: What do the two parts of the Japanese word “karaoke” mean?
+answer: Empty and orchestra
+wrong: Loud and voice
+wrong: Night and song
+wrong: Friend and stage
+why: The second part is short for “ōkesutora”, which Japanese had itself borrowed from English.
+source: Merriam-Webster | https://www.merriam-webster.com/dictionary/karaoke
+source: American Heritage Dictionary | https://www.ahdictionary.com/word/search.html?q=karaoke

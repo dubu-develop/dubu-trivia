@@ -1,0 +1,8 @@
+question: Which author gave the word “portmanteau” its sense of two words packed into one?
+answer: Lewis Carroll
+wrong: Edward Lear
+wrong: Charles Dickens
+wrong: Jonathan Swift
+why: Humpty Dumpty explains it to Alice in Through the Looking-Glass. The author's own blend “chortle” is still in use.
+source: Merriam-Webster | https://www.merriam-webster.com/dictionary/portmanteau
+source: American Heritage Dictionary | https://www.ahdictionary.com/word/search.html?q=portmanteau

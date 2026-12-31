@@ -1,0 +1,8 @@
+question: From which language did English borrow the word “shampoo”?
+answer: Hindi
+wrong: Persian
+wrong: Malay
+wrong: Turkish
+why: It goes back to a verb meaning to press or knead. English has used the word since 1762.
+source: Merriam-Webster | https://www.merriam-webster.com/dictionary/shampoo
+source: American Heritage Dictionary | https://www.ahdictionary.com/word/search.html?q=shampoo

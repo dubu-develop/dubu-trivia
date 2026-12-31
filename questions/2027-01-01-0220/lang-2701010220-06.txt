@@ -1,0 +1,8 @@
+question: Which language gave English the word “tattoo” for a design on the skin?
+answer: Tahitian
+wrong: Japanese
+wrong: Zulu
+wrong: Tamil
+why: The other “tattoo”, a signal calling soldiers back to quarters, is unrelated: it comes from a Dutch phrase for shutting the taps in taverns.
+source: Merriam-Webster | https://www.merriam-webster.com/dictionary/tattoo
+source: American Heritage Dictionary | https://www.ahdictionary.com/word/search.html?q=tattoo

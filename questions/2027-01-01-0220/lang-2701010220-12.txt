@@ -1,0 +1,8 @@
+question: What did the Latin word behind “candidate” originally mean?
+answer: Dressed in white
+wrong: Honest in speech
+wrong: Chosen by lot
+wrong: Holding a candle
+why: Romans who stood for public office wore a toga that had been whitened with chalk.
+source: Merriam-Webster | https://www.merriam-webster.com/dictionary/candidate
+source: American Heritage Dictionary | https://www.ahdictionary.com/word/search.html?q=candidate

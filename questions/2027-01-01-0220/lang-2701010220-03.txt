@@ -1,0 +1,8 @@
+question: What do the Greek words behind “hippopotamus” mean?
+answer: River horse
+wrong: Water pig
+wrong: Mud cow
+wrong: Giant mouth
+why: “Hippos” is the horse and “potamos” the river. The ancient Greeks gave the name to an animal they saw in Africa.
+source: Merriam-Webster | https://www.merriam-webster.com/dictionary/hippopotamus
+source: American Heritage Dictionary | https://www.ahdictionary.com/word/search.html?q=hippopotamus

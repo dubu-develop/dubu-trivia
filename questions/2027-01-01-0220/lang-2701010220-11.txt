@@ -1,0 +1,8 @@
+question: What is the last letter of the Greek alphabet?
+answer: Omega
+wrong: Zeta
+wrong: Sigma
+wrong: Psi
+why: It is the 24th letter. In English its name can also stand for the end of anything.
+source: Merriam-Webster | https://www.merriam-webster.com/dictionary/omega
+source: American Heritage Dictionary | https://www.ahdictionary.com/word/search.html?q=omega

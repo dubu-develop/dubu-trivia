@@ -1,0 +1,8 @@
+question: Which language of southern Africa developed from 17th-century Dutch?
+answer: Afrikaans
+wrong: Xhosa
+wrong: Frisian
+wrong: Papiamento
+why: It is one of the official languages of South Africa.
+source: Merriam-Webster | https://www.merriam-webster.com/dictionary/Afrikaans
+source: American Heritage Dictionary | https://www.ahdictionary.com/word/search.html?q=Afrikaans

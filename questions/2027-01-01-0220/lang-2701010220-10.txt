@@ -1,0 +1,8 @@
+question: From which language did English borrow the word “sauna”?
+answer: Finnish
+wrong: Swedish
+wrong: Estonian
+wrong: Russian
+why: It is a fairly young loan: the first known use in English dates from 1881.
+source: Merriam-Webster | https://www.merriam-webster.com/dictionary/sauna
+source: American Heritage Dictionary | https://www.ahdictionary.com/word/search.html?q=sauna

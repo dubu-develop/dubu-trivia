@@ -1,0 +1,8 @@
+question: What does the Japanese word “tsunami” literally mean?
+answer: Harbour wave
+wrong: Angry sea
+wrong: Moving earth
+wrong: Wall of water
+why: Out at sea such a wave often passes unnoticed. It rises and does its damage in shallow water near the shore.
+source: Merriam-Webster | https://www.merriam-webster.com/dictionary/tsunami
+source: American Heritage Dictionary | https://www.ahdictionary.com/word/search.html?q=tsunami

@@ -1,0 +1,8 @@
+question: The name “orangutan” combines the Malay word for “man” with the word for what?
+answer: Forest
+wrong: Orange
+wrong: Long arm
+wrong: Mountain
+why: “Orang” is the man and “hutan” the forest, so the name has nothing to do with the colour of the fur.
+source: Merriam-Webster | https://www.merriam-webster.com/dictionary/orangutan
+source: American Heritage Dictionary | https://www.ahdictionary.com/word/search.html?q=orangutan

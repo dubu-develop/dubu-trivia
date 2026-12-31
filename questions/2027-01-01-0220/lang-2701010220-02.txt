@@ -1,0 +1,8 @@
+question: The word “algebra” goes back to a word in which language?
+answer: Arabic
+wrong: Greek
+wrong: Hebrew
+wrong: Sanskrit
+why: “Al-jabr” meant restoring something, and was also used for setting broken bones.
+source: Merriam-Webster | https://www.merriam-webster.com/dictionary/algebra
+source: American Heritage Dictionary | https://www.ahdictionary.com/word/search.html?q=algebra

@@ -1,0 +1,7 @@
+question: What is a word with the opposite meaning of another word called?
+answer: Antonym
+wrong: Synonym
+wrong: Homonym
+wrong: Acronym
+why: Many words have none: there is no opposite of “sandwich”, for example.
+source: Merriam-Webster | https://www.merriam-webster.com/dictionary/antonym

@@ -1,0 +1,8 @@
+question: From which language did English borrow the word “ski”?
+answer: Norwegian
+wrong: Finnish
+wrong: German
+wrong: Russian
+why: Its Old Norse ancestor meant a stick of wood.
+source: Merriam-Webster | https://www.merriam-webster.com/dictionary/ski
+source: American Heritage Dictionary | https://www.ahdictionary.com/word/search.html?q=ski
