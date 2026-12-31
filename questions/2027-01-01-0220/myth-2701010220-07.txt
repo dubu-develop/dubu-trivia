@@ -1,0 +1,8 @@
+question: Which plant caused the death of the Norse god Balder?
+answer: Mistletoe
+wrong: Ivy
+wrong: Hemlock
+wrong: Nightshade
+why: His mother Frigg had made all things swear not to harm him, but thought this one too young and feeble to ask. Loki found out.
+source: The Eddas, Project Gutenberg | https://www.gutenberg.org/cache/epub/14726/pg14726.txt
+source: Merriam-Webster | https://www.merriam-webster.com/dictionary/Balder

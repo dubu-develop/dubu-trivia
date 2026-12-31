@@ -1,0 +1,7 @@
+question: Under which tree is the Buddha said to have reached enlightenment?
+answer: The Bodhi tree
+wrong: The Mango tree
+wrong: The Sandalwood tree
+wrong: The Neem tree
+why: The name means “tree of awakening”. The Mahabodhi Temple at the site is a place of pilgrimage today.
+source: BBC Religions | https://www.bbc.co.uk/religion/religions/buddhism/history/history.shtml

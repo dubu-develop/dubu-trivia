@@ -1,0 +1,8 @@
+question: The Avesta is the holy book of which religion?
+answer: Zoroastrianism
+wrong: Jainism
+wrong: Manichaeism
+wrong: Taoism
+why: The faith was the official religion of Persia for more than 1,000 years. Its followers worship together in fire temples.
+source: BBC Religions | https://www.bbc.co.uk/religion/religions/zoroastrian/ataglance/glance.shtml
+source: Merriam-Webster | https://www.merriam-webster.com/dictionary/Avesta

@@ -1,0 +1,7 @@
+question: Which fruit binds Persephone to spend part of each year in the underworld?
+answer: Pomegranate
+wrong: Fig
+wrong: Apple
+wrong: Grape
+why: Having eaten some of its seeds there, she must keep returning to Hades. Her return to the earth each year brings the spring.
+source: Theoi Project | https://www.theoi.com/Khthonios/Persephone.html

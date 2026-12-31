@@ -1,0 +1,7 @@
+question: Anansi, the trickster of West African tales, usually appears as which animal?
+answer: A spider
+wrong: A hare
+wrong: A tortoise
+wrong: A monkey
+why: The name is simply the word for the animal in the Twi language. The stories are also told in the Caribbean.
+source: Merriam-Webster | https://www.merriam-webster.com/dictionary/Anansi

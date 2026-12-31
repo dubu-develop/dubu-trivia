@@ -1,0 +1,8 @@
+question: In which month of the Islamic calendar do Muslims fast from dawn to sunset?
+answer: Ramadan
+wrong: Muharram
+wrong: Rajab
+wrong: Shawwal
+why: It is the ninth month of the year. Muslims believe that the Qur'an was first revealed in it.
+source: BBC Religions | https://www.bbc.co.uk/religion/religions/islam/practices/ramadan_1.shtml
+source: Merriam-Webster | https://www.merriam-webster.com/dictionary/Ramadan

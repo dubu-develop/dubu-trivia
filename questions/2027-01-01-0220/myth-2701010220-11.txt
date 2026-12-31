@@ -1,0 +1,7 @@
+question: In Greek myth, what must Sisyphus do for ever?
+answer: Roll a rock up a hill
+wrong: Fill a leaking jar
+wrong: Hold up the sky
+wrong: Reach for fruit he cannot touch
+why: The rock always rolls down again. The king was punished for tricking the gods, and endless work is still called “Sisyphean”.
+source: Merriam-Webster | https://www.merriam-webster.com/dictionary/Sisyphean

@@ -1,0 +1,8 @@
+question: Which Egyptian god of the underworld was the husband of Isis?
+answer: Osiris
+wrong: Horus
+wrong: Ra
+wrong: Thoth
+why: Isis was his sister as well as his wife. His name reached English through Greek and Latin.
+source: Merriam-Webster, Osiris | https://www.merriam-webster.com/dictionary/Osiris
+source: Merriam-Webster, Isis | https://www.merriam-webster.com/dictionary/Isis

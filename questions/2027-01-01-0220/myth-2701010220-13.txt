@@ -1,0 +1,7 @@
+question: Rastafarians revere Haile Selassie, a former ruler of which country?
+answer: Ethiopia
+wrong: Jamaica
+wrong: Kenya
+wrong: Sudan
+why: The religion grew up in Jamaica after his coronation in 1930 and drew on the ideas of Marcus Garvey.
+source: BBC Religions | https://www.bbc.co.uk/religion/religions/rastafari/ataglance/glance.shtml

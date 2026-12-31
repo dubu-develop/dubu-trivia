@@ -1,0 +1,7 @@
+question: In the legend of Rome, which animal nursed the twins Romulus and Remus?
+answer: A she-wolf
+wrong: A she-bear
+wrong: A lioness
+wrong: A goat
+why: The twins had been thrown into the river in a basket on the orders of a king. Shepherds found them and raised them.
+source: Livius.org | https://www.livius.org/articles/person/romulus/

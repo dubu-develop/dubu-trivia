@@ -1,0 +1,7 @@
+question: What was the duty of Cerberus in Greek myth?
+answer: To guard the underworld
+wrong: To pull the sun's chariot
+wrong: To carry Zeus's thunderbolts
+wrong: To watch the golden apples
+why: The three-headed hound kept the dead from escaping. Fetching him was one of the labours of Heracles.
+source: Theoi Project | https://www.theoi.com/Ther/KuonKerberos.html

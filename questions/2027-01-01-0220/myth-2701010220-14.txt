@@ -1,0 +1,8 @@
+question: What is the gateway at the approach to a Shinto shrine called?
+answer: Torii
+wrong: Tatami
+wrong: Shoji
+wrong: Pagoda
+why: It helps to separate the shrine, where the spirits called kami live, from the rest of the world.
+source: Merriam-Webster | https://www.merriam-webster.com/dictionary/torii
+source: BBC Religions | https://www.bbc.co.uk/religion/religions/shinto/places/shrines_1.shtml

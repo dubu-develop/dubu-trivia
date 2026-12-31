@@ -1,0 +1,8 @@
+question: Which monster was kept in the labyrinth of Crete?
+answer: The Minotaur
+wrong: The Chimera
+wrong: The Sphinx
+wrong: The Hydra
+why: It had the head of a bull. Daedalus built the maze for King Minos, and the hero Theseus finally killed the beast.
+source: Theoi Project | https://www.theoi.com/Ther/Minotauros.html
+source: Merriam-Webster | https://www.merriam-webster.com/dictionary/Minotaur

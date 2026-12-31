@@ -1,0 +1,7 @@
+question: In Norse myth, what do people see when they look at the bridge Bifröst?
+answer: The rainbow
+wrong: The Milky Way
+wrong: The northern lights
+wrong: The setting sun
+why: The gods built it from earth to heaven. It is fated to break when the sons of Muspell ride over it.
+source: The Eddas, Project Gutenberg | https://www.gutenberg.org/cache/epub/14726/pg14726.txt

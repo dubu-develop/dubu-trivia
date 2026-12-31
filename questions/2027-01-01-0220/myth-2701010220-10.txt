@@ -1,0 +1,7 @@
+question: Which Hawaiian deity is linked to volcanoes?
+answer: Pele
+wrong: Maui
+wrong: Kanaloa
+wrong: Lono
+why: The full name is Pelehonuamea. The deity is honoured as the creator of volcanic landscapes.
+source: Hawaiʻi Volcanoes National Park | https://www.nps.gov/havo/learn/historyculture/index.htm

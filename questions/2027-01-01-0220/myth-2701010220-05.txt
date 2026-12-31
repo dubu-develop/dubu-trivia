@@ -1,0 +1,7 @@
+question: Which South Asian festival is known as the festival of lights?
+answer: Diwali
+wrong: Holi
+wrong: Vaisakhi
+wrong: Raksha Bandhan
+why: Jains and Sikhs celebrate it as well as Hindus. One legend behind it is the return of Rama and Sita from fourteen years of exile.
+source: BBC Religions | https://www.bbc.co.uk/religion/religions/hinduism/holydays/diwali.shtml
