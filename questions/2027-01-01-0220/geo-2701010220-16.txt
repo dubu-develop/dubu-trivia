@@ -1,0 +1,7 @@
+question: What was Burkina Faso called until 1984?
+answer: Upper Volta
+wrong: Dahomey
+wrong: French Sudan
+wrong: Gold Coast
+why: The new name came in under Thomas Sankara, who had taken power in a coup the year before.
+source: BBC News | https://www.bbc.co.uk/news/world-africa-13072774

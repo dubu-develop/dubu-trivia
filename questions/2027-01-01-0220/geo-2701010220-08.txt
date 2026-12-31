@@ -1,0 +1,7 @@
+question: From which city did Myanmar's rulers move the capital in 2005?
+answer: Yangon
+wrong: Mandalay
+wrong: Bago
+wrong: Mawlamyine
+why: The new capital, Nay Pyi Daw, was built in the centre of the country and got its name in 2006.
+source: BBC News | https://www.bbc.co.uk/news/world-asia-pacific-12990563

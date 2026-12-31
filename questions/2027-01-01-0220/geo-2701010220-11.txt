@@ -1,0 +1,7 @@
+question: Easter Island in the Pacific belongs to which country?
+answer: Chile
+wrong: Peru
+wrong: Ecuador
+wrong: France
+why: The island, also called Rapa Nui, lies about 3,200 kilometres off the coast and has hundreds of large stone statues.
+source: Merriam-Webster | https://www.merriam-webster.com/dictionary/Easter%20Island

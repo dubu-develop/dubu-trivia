@@ -1,0 +1,8 @@
+question: Which mountain has the highest summit above sea level?
+answer: Mount Everest
+wrong: K2
+wrong: Kangchenjunga
+wrong: Chimborazo
+why: Measured from the centre of the Earth, Chimborazo in Ecuador wins instead, because the planet bulges at the equator.
+source: NOAA Ocean Service | https://oceanservice.noaa.gov/facts/highestpoint.html
+source: Merriam-Webster | https://www.merriam-webster.com/dictionary/Mount%20Everest

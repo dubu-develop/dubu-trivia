@@ -1,0 +1,7 @@
+question: Which country's flag is made of two triangles, one above the other?
+answer: Nepal
+wrong: Bhutan
+wrong: Sri Lanka
+wrong: Laos
+why: The country's constitution contains precise instructions on how to draw the flag.
+source: The World | https://theworld.org/stories/2015/06/03/funny-shape-nepals-flag

@@ -1,0 +1,7 @@
+question: In which country are the ruins of the ancient city of Angkor?
+answer: Cambodia
+wrong: Thailand
+wrong: Vietnam
+wrong: Laos
+why: Angkor was a capital of the Khmers. The nearby temple of Angkor Wat dates from the early 12th century.
+source: Merriam-Webster | https://www.merriam-webster.com/dictionary/Angkor

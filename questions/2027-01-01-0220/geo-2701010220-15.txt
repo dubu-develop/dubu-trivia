@@ -1,0 +1,7 @@
+question: Which sea is bounded by ocean currents instead of coasts?
+answer: Sargasso Sea
+wrong: Coral Sea
+wrong: Tasman Sea
+wrong: Labrador Sea
+why: It lies within the Atlantic Ocean and is named after sargassum, a floating brown seaweed that shelters fish and young turtles.
+source: NOAA Ocean Service | https://oceanservice.noaa.gov/facts/sargassosea.html

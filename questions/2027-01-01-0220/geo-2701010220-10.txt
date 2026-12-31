@@ -1,0 +1,7 @@
+question: Victoria Falls lies on which river?
+answer: Zambezi
+wrong: Congo
+wrong: Limpopo
+wrong: Orange
+why: The waterfall is on the border between Zambia and Zimbabwe and is 108 metres high.
+source: Merriam-Webster | https://www.merriam-webster.com/dictionary/Victoria%20Falls

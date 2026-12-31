@@ -1,0 +1,7 @@
+question: Which two seas does the Suez Canal connect?
+answer: The Mediterranean Sea and the Red Sea
+wrong: The Black Sea and the Aegean Sea
+wrong: The Red Sea and the Arabian Sea
+wrong: The Caspian Sea and the Black Sea
+why: The canal is more than 160 kilometres long and cuts through the Isthmus of Suez in north-eastern Egypt.
+source: Merriam-Webster | https://www.merriam-webster.com/dictionary/Suez%20Canal

@@ -1,0 +1,7 @@
+question: Which country was formerly called Ceylon?
+answer: Sri Lanka
+wrong: Myanmar
+wrong: Bangladesh
+wrong: Maldives
+why: It lies off the south-eastern coast of India and is a republic within the Commonwealth.
+source: Merriam-Webster | https://www.merriam-webster.com/dictionary/Sri%20Lanka

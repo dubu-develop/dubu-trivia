@@ -1,0 +1,7 @@
+question: Antananarivo is the capital of which island country?
+answer: Madagascar
+wrong: Mauritius
+wrong: Comoros
+wrong: Seychelles
+why: The city lies in the east central part of the island, not on the coast. It was formerly called Tananarive.
+source: Merriam-Webster | https://www.merriam-webster.com/dictionary/Antananarivo

@@ -1,0 +1,8 @@
+question: What is the largest island in the world?
+answer: Greenland
+wrong: New Guinea
+wrong: Borneo
+wrong: Madagascar
+why: An ice sheet covers about 80 percent of it. Australia is larger but is left out of this ranking.
+source: US National Snow and Ice Data Center | https://nsidc.org/learn/parts-cryosphere/ice-sheets/ice-sheet-quick-facts
+source: Merriam-Webster | https://www.merriam-webster.com/dictionary/Greenland

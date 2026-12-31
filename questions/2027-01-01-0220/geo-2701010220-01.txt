@@ -1,0 +1,8 @@
+question: What is the capital of Mongolia?
+answer: Ulaanbaatar
+wrong: Astana
+wrong: Bishkek
+wrong: Tashkent
+why: The city was formerly called Urga. Its name is also written Ulan Bator.
+source: Merriam-Webster | https://www.merriam-webster.com/dictionary/Ulaanbaatar
+source: BBC News | https://www.bbc.co.uk/news/world-asia-pacific-15460525
