@@ -50,3 +50,4 @@ python3 tools/check.py all
 ```
 
 `get` copies the question files of the branch `questions` into the folder `bank/`, which belongs to no branch. `all` checks every file there. `python3 tools/check.py` alone names all commands.
+
