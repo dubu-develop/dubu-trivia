@@ -1,0 +1,7 @@
+question: Horseshoe crabs have blue blood because it is based on which metal?
+answer: Copper
+wrong: Iron
+wrong: Cobalt
+wrong: Zinc
+why: The blood clots quickly when it meets bacterial toxins, so it is used to test vaccines and medical devices.
+source: NOAA Ocean Service | https://oceanservice.noaa.gov/facts/horseshoe-crab.html

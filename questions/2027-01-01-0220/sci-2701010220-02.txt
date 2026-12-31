@@ -1,0 +1,7 @@
+question: Which vitamin does the human body make when skin is exposed to sunlight?
+answer: Vitamin D
+wrong: Vitamin A
+wrong: Vitamin C
+wrong: Vitamin K
+why: Very few foods contain it naturally, so diet alone is often a poor supply.
+source: MedlinePlus | https://medlineplus.gov/vitamind.html

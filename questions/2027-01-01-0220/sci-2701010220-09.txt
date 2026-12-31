@@ -1,0 +1,8 @@
+question: In which plant did Barbara McClintock discover genes that change position?
+answer: Maize
+wrong: Pea
+wrong: Tobacco
+wrong: Rice
+why: The colours of the kernels gave the clue. These mobile elements can switch nearby genes on or off.
+source: The Nobel Prize | https://www.nobelprize.org/prizes/medicine/1983/mcclintock/facts/
+source: Nature Education | https://www.nature.com/scitable/topicpage/barbara-mcclintock-and-the-discovery-of-jumping-34083/

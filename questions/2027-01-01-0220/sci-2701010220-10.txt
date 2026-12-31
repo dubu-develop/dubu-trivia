@@ -1,0 +1,7 @@
+question: Which part of the brain is chiefly concerned with coordinating muscles and keeping balance?
+answer: Cerebellum
+wrong: Hippocampus
+wrong: Hypothalamus
+wrong: Amygdala
+why: It sits between the brain stem and the back of the cerebrum, and its Latin name is a diminutive of “cerebrum”.
+source: Merriam-Webster | https://www.merriam-webster.com/dictionary/cerebellum

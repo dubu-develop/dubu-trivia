@@ -1,0 +1,7 @@
+question: Tu Youyou shared a 2015 Nobel Prize for work that led to a treatment for which disease?
+answer: Malaria
+wrong: Tuberculosis
+wrong: Cholera
+wrong: Yellow fever
+why: After studying traditional herbal medicines, Tu Youyou extracted the active substance, artemisinin, from sweet wormwood.
+source: The Nobel Prize | https://www.nobelprize.org/prizes/medicine/2015/tu/facts/

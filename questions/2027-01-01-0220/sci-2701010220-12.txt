@@ -1,0 +1,7 @@
+question: Which Australian animal is known for its cube-shaped droppings?
+answer: Wombat
+wrong: Koala
+wrong: Wallaby
+wrong: Echidna
+why: Its long, irregular intestines seem to shape the cubes. Its pouch opens to the rear, which keeps out dirt while it digs.
+source: National Geographic | https://www.nationalgeographic.com/animals/mammals/facts/common-wombat

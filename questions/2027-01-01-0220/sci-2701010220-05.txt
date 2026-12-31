@@ -1,0 +1,8 @@
+question: How many oxygen atoms are in one molecule of ozone?
+answer: Three
+wrong: One
+wrong: Two
+wrong: Four
+why: High in the atmosphere, sunlight makes ozone out of ordinary oxygen, and the ozone then holds back harmful ultraviolet rays.
+source: US Environmental Protection Agency | https://www.epa.gov/ozone-pollution-and-your-patients-health/what-ozone
+source: Merriam-Webster | https://www.merriam-webster.com/dictionary/ozone

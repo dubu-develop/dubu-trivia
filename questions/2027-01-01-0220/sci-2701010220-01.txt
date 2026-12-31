@@ -1,0 +1,8 @@
+question: How many chambers does the human heart have?
+answer: Four
+wrong: Two
+wrong: Three
+wrong: Six
+why: Two thin-walled atria receive the blood and two thick-walled ventricles pump it out. Birds have the same arrangement.
+source: MedlinePlus | https://medlineplus.gov/ency/anatomyvideos/000067.htm
+source: Merriam-Webster | https://www.merriam-webster.com/dictionary/heart

@@ -1,0 +1,7 @@
+question: Which organ of the body makes insulin?
+answer: Pancreas
+wrong: Liver
+wrong: Spleen
+wrong: Gallbladder
+why: Insulin helps glucose move from the blood into the cells, which use it for energy.
+source: US National Institute of Diabetes (NIDDK) | https://www.niddk.nih.gov/health-information/diabetes/overview/what-is-diabetes

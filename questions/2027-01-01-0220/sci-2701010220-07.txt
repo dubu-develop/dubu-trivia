@@ -1,0 +1,7 @@
+question: What does the Saffir-Simpson scale rate?
+answer: Hurricanes
+wrong: Earthquakes
+wrong: Volcanic eruptions
+wrong: Tsunamis
+why: Its categories 1 to 5 depend only on the highest sustained wind speed, not on rain or storm surge.
+source: US National Hurricane Center | https://www.nhc.noaa.gov/aboutsshws.php

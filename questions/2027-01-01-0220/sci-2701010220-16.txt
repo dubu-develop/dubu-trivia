@@ -1,0 +1,7 @@
+question: Which metal has the chemical symbol W?
+answer: Tungsten
+wrong: Titanium
+wrong: Vanadium
+wrong: Zirconium
+why: The letter fits its other name, wolfram. The word “tungsten” is Swedish for “heavy stone”.
+source: Merriam-Webster | https://www.merriam-webster.com/dictionary/tungsten

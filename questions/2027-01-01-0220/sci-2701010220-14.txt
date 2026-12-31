@@ -1,0 +1,7 @@
+question: What gives flamingos their pink colour?
+answer: Pigments in their food
+wrong: Iron in lake mud
+wrong: Exposure to sunlight
+wrong: Oil from their skin
+why: The pigments are carotenoids, found in algae and brine shrimp. Chicks hatch greyish white and need several years to turn pink.
+source: Smithsonian's National Zoo | https://nationalzoo.si.edu/animals/news/why-are-flamingos-pink-and-other-flamingo-facts

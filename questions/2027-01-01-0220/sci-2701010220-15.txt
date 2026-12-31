@@ -1,0 +1,8 @@
+question: Which are the only mammals capable of true flight?
+answer: Bats
+wrong: Flying squirrels
+wrong: Colugos
+wrong: Sugar gliders
+why: The wing is a thin skin stretched between four long fingers. The name of their order, Chiroptera, is Greek for “hand wing”.
+source: National Geographic | https://www.nationalgeographic.com/animals/mammals/facts/bats
+source: National Wildlife Federation | https://www.nwf.org/Educational-Resources/Wildlife-Guide/Mammals/Bats

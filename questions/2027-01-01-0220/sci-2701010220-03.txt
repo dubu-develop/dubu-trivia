@@ -1,0 +1,7 @@
+question: Scurvy is caused by a severe lack of which vitamin?
+answer: Vitamin C
+wrong: Vitamin A
+wrong: Vitamin D
+wrong: Vitamin E
+why: Its chemical name is ascorbic acid. A lack of it leads to gum disease and wounds that heal badly.
+source: MedlinePlus | https://medlineplus.gov/ency/article/000355.htm

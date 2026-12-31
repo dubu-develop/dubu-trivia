@@ -1,0 +1,7 @@
+question: Which type of rock forms when molten rock cools and hardens?
+answer: Igneous
+wrong: Sedimentary
+wrong: Metamorphic
+wrong: Fossiliferous
+why: The name comes from “ignis”, the Latin word for fire. Pumice and granite both belong to this type.
+source: US National Park Service | https://www.nps.gov/subjects/geology/igneous.htm
