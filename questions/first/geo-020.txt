@@ -1,0 +1,9 @@
+question: What is the capital of New Zealand?
+answer: Wellington
+wrong: Auckland
+wrong: Christchurch
+wrong: Queenstown
+why: Wellington is the southernmost capital of any sovereign country, and famously windy.
+source: Guinness World Records: Most southerly capital | https://www.guinnessworldrecords.com/world-records/65047-most-southerly-capital-city
+source: WorldAtlas: Southernmost capitals | https://www.worldatlas.com/articles/the-world-s-southernmost-country-capitals.html
+source: Wikipedia: Wellington | https://en.wikipedia.org/wiki/Wellington

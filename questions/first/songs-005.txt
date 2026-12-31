@@ -1,0 +1,9 @@
+question: Who recorded "Despacito" (2017)?
+answer: Luis Fonsi and Daddy Yankee
+wrong: Shakira and Maluma
+wrong: J Balvin and Bad Bunny
+wrong: Ricky Martin and Enrique Iglesias
+why: Its video was the first on YouTube to pass 5 billion views. A remix with Justin Bieber took it to number one in the US.
+source: Guinness World Records | https://www.guinnessworldrecords.com/world-records/520890-first-youtube-video-to-receive-5-billion-views
+source: Wikipedia: Despacito | https://en.wikipedia.org/wiki/Despacito
+source: Wikipedia: Luis Fonsi | https://en.wikipedia.org/wiki/Luis_Fonsi

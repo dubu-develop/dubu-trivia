@@ -1,0 +1,8 @@
+question: Which singer made "Respect" (1967) a signature hit?
+answer: Aretha Franklin
+wrong: Diana Ross
+wrong: Etta James
+wrong: Tina Turner
+why: Otis Redding released the original in 1965. Aretha's version added the famous spelling-out of the title, said to be her sister Carolyn's idea.
+source: American Songwriter | https://americansongwriter.com/who-wrote-the-historic-song-respect/?nb=1
+source: Wikipedia: Respect (song) | https://en.wikipedia.org/wiki/Respect_(song)

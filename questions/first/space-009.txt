@@ -1,0 +1,8 @@
+question: What is the largest moon in the solar system?
+answer: Ganymede
+wrong: Titan
+wrong: Callisto
+wrong: Europa
+why: Jupiter's Ganymede is bigger than the planet Mercury, and it is the only moon known to have its own magnetic field.
+source: NASA: Ganymede | https://science.nasa.gov/jupiter/jupiter-moons/ganymede/
+source: Wikipedia: Ganymede (moon) | https://en.wikipedia.org/wiki/Ganymede_(moon)

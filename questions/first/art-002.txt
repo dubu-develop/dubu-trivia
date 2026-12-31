@@ -1,0 +1,9 @@
+question: How many keys does a standard piano have?
+answer: 88
+wrong: 76
+wrong: 92
+wrong: 64
+why: There are 52 white keys and 36 black keys, spanning just over seven octaves.
+source: Classic FM | https://www.classicfm.com/discover-music/instruments/piano/why-88-keys/
+source: HyperPhysics, Georgia State University | https://hyperphysics.gsu.edu/hbase/Music/pianof.html
+source: Wikipedia: Piano | https://en.wikipedia.org/wiki/Piano

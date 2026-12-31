@@ -1,0 +1,8 @@
+question: Which gas do plants take in for photosynthesis?
+answer: Carbon dioxide
+wrong: Oxygen
+wrong: Nitrogen
+wrong: Methane
+why: Plants combine carbon dioxide and water using sunlight to make sugar, and release oxygen as a by-product.
+source: National Geographic: Photosynthesis | https://education.nationalgeographic.org/resource/photosynthesis/
+source: Wikipedia: Photosynthesis | https://en.wikipedia.org/wiki/Photosynthesis

@@ -1,0 +1,8 @@
+question: Which band released "Hotel California" (1977)?
+answer: Eagles
+wrong: Fleetwood Mac
+wrong: Lynyrd Skynyrd
+wrong: The Doobie Brothers
+why: The song is famous for its long dual guitar solo by Don Felder and Joe Walsh at the end.
+source: American Songwriter | https://americansongwriter.com/behind-the-song-the-eagles-hotel-california/
+source: Wikipedia: Hotel California | https://en.wikipedia.org/wiki/Hotel_California

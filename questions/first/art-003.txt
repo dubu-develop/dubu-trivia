@@ -1,0 +1,7 @@
+question: Which composer kept writing music after going almost completely deaf?
+answer: Ludwig van Beethoven
+wrong: Wolfgang Amadeus Mozart
+wrong: Johann Sebastian Bach
+wrong: Joseph Haydn
+why: His Ninth Symphony dates from that time. At its premiere he had to be turned around to see the audience applauding.
+source: Wikipedia: Symphony No. 9 (Beethoven) | https://en.wikipedia.org/wiki/Symphony_No._9_(Beethoven)

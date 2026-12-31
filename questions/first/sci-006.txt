@@ -1,0 +1,8 @@
+question: Which particle in an atom's nucleus has no electric charge?
+answer: Neutron
+wrong: Proton
+wrong: Electron
+wrong: Positron
+why: James Chadwick discovered the neutron in 1932. Having no charge lets it slip deep into matter, but also makes it hard to detect.
+source: American Physical Society: Neutron | https://www.aps.org/apsnews/2007/05/may-1932-chadwick-discovery-neutron
+source: Wikipedia: Neutron | https://en.wikipedia.org/wiki/Neutron

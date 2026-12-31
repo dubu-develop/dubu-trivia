@@ -1,0 +1,9 @@
+question: The word "salary" is linked to which substance?
+answer: Salt
+wrong: Silver
+wrong: Sail cloth
+wrong: Soap
+why: It comes from Latin salarium, from sal, "salt". The story that Roman soldiers were paid in salt is probably a myth, but the root is real.
+source: American Heritage Dictionary: salary | https://ahdictionary.com/word/search.html?q=salary
+source: Wordorigins.org: salary | https://www.wordorigins.org/big-list-entries/salary
+source: Wikipedia: Salary | https://en.wikipedia.org/wiki/Salary

@@ -1,0 +1,9 @@
+question: Which part of a cell makes most of its energy (ATP)?
+answer: Mitochondrion
+wrong: Ribosome
+wrong: Nucleus
+wrong: Golgi apparatus
+why: Mitochondria have their own small loop of DNA, a leftover from when they were free-living bacteria, and you inherit it almost entirely from your mother.
+source: NHGRI: Mitochondria | https://www.genome.gov/genetics-glossary/Mitochondria
+source: NHGRI: Mitochondrial DNA | https://www.genome.gov/genetics-glossary/Mitochondrial-DNA
+source: Wikipedia: Mitochondrial DNA | https://en.wikipedia.org/wiki/Mitochondrial_DNA

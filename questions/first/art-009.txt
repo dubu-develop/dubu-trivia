@@ -1,0 +1,8 @@
+question: Michelangelo painted the ceiling of which building between 1508 and 1512?
+answer: The Sistine Chapel
+wrong: St Peter's Basilica
+wrong: Florence Cathedral
+wrong: Notre-Dame de Paris
+why: He considered himself a sculptor first. He did later design the dome of St Peter's, which is why that answer is tempting.
+source: Wikipedia: Sistine Chapel ceiling | https://en.wikipedia.org/wiki/Sistine_Chapel_ceiling
+source: History.com: Michelangelo | https://www.history.com/articles/michelangelo

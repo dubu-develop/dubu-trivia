@@ -1,0 +1,8 @@
+question: Which band recorded "Bohemian Rhapsody" in 1975?
+answer: Queen
+wrong: Led Zeppelin
+wrong: Pink Floyd
+wrong: The Who
+why: It runs almost six minutes and has no chorus. Their label thought it was too long to be a single; it went to number one in the UK.
+source: PBS NewsHour | https://www.pbs.org/newshour/arts/8-things-didnt-know-bohemian-rhapsody
+source: Wikipedia: Bohemian Rhapsody | https://en.wikipedia.org/wiki/Bohemian_Rhapsody

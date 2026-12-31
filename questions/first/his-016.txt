@@ -1,0 +1,9 @@
+question: What kind of organism caused the Black Death of the 1340s and 1350s?
+answer: A bacterium
+wrong: A virus
+wrong: A fungus
+wrong: A parasitic worm
+why: Alexandre Yersin identified it in 1894, and it is now called Yersinia pestis. Estimates of the deaths in Europe run from a quarter to over half of the population.
+source: History.com: Black Death | https://www.history.com/articles/black-death
+source: Utah State University | https://artsci.usu.edu/history/classics/course-resources/hist-1100/section-6
+source: Wikipedia: Black Death | https://en.wikipedia.org/wiki/Black_Death

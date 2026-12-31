@@ -1,0 +1,9 @@
+question: Where is Olympus Mons, the tallest volcano known in the solar system?
+answer: Mars
+wrong: Venus
+wrong: Io
+wrong: Earth's Moon
+why: It rises more than 20 km, over twice the height of Everest above sea level, and covers about as much ground as Italy.
+source: Sky at Night Magazine: Olympus Mons | https://skyatnightmagazine.com/space-science/olympus-mons
+source: NASA: Mars facts | https://science.nasa.gov/mars/facts/
+source: Wikipedia: Olympus Mons | https://en.wikipedia.org/wiki/Olympus_Mons

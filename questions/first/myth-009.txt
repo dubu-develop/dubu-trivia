@@ -1,0 +1,9 @@
+question: What is the name of the world tree in Norse mythology?
+answer: Yggdrasil
+wrong: Bifröst
+wrong: Valhalla
+wrong: Midgard
+why: Its branches link the nine worlds. Bifröst is the rainbow bridge and Midgard is the world of humans.
+source: Norse Mythology for Smart People: Yggdrasil | https://norse-mythology.org/cosmology/yggdrasil-and-the-well-of-urd/
+source: Norse Mythology for Smart People: Bifrost | https://norse-mythology.org/cosmology/bifrost/
+source: Wikipedia: Yggdrasil | https://en.wikipedia.org/wiki/Yggdrasil

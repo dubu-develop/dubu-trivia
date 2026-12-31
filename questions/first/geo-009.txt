@@ -1,0 +1,9 @@
+question: Which strait separates Europe from Africa?
+answer: Strait of Gibraltar
+wrong: Bosporus
+wrong: Dardanelles
+wrong: Strait of Messina
+why: At its narrowest it is only about 13 to 14 km wide. In ancient times the heights on its two sides were known as the Pillars of Hercules.
+source: NASA: Strait of Gibraltar | https://science.nasa.gov/earth/earth-observatory/the-strait-of-gibraltar-in-3d-3926/
+source: NASA JPL: Gibraltar | https://www.jpl.nasa.gov/images/pia02657-aster-gibraltar/
+source: Wikipedia: Strait of Gibraltar | https://en.wikipedia.org/wiki/Strait_of_Gibraltar

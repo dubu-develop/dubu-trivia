@@ -1,0 +1,8 @@
+question: "Quarantine" comes from the Italian for what?
+answer: Forty days
+wrong: Locked door
+wrong: Sickness
+wrong: Island
+why: In plague times, ships arriving in Venice had to wait before anyone could come ashore. In Venetian the forty-day wait was called quarantena.
+source: American Heritage Dictionary: quarantine | https://ahdictionary.com/word/search.html?q=quarantine
+source: Wikipedia: Quarantine | https://en.wikipedia.org/wiki/Quarantine

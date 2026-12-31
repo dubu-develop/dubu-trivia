@@ -1,0 +1,9 @@
+question: Which planet takes longer to spin once than to go around the Sun?
+answer: Venus
+wrong: Mercury
+wrong: Mars
+wrong: Neptune
+why: Venus takes 243 Earth days to spin once but only 225 to go around the Sun. As it spins backwards, one sunrise follows the last after about 117 Earth days.
+source: NASA: Venus facts | https://science.nasa.gov/venus/venus-facts/
+source: NASA: Mercury facts | https://science.nasa.gov/mercury/facts/
+source: Wikipedia: Venus | https://en.wikipedia.org/wiki/Venus

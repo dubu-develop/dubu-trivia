@@ -1,0 +1,9 @@
+question: Roughly how long does sunlight take to reach Earth?
+answer: About 8 minutes
+wrong: About 8 seconds
+wrong: About 8 hours
+wrong: About 1 minute
+why: It takes about 8 minutes 20 seconds on average, so we always see the Sun as it was about 8 minutes ago.
+source: Smithsonian: Light from the Sun | https://howthingsfly.si.edu/ask-an-explainer/how-long-does-it-take-light-sun-get-earth
+source: WorldAtlas: Sunlight travel time | https://www.worldatlas.com/space/how-long-does-it-take-sunlight-to-reach-earth.html
+source: Wikipedia: Sun | https://en.wikipedia.org/wiki/Sun

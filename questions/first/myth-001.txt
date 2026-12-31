@@ -1,0 +1,9 @@
+question: Who is the Norse god of thunder?
+answer: Thor
+wrong: Odin
+wrong: Loki
+wrong: Tyr
+why: Thursday is named after him: "Thor's day". Tuesday comes from Tyr, and Wednesday from Odin, also called Woden.
+source: Norse Mythology for Smart People | https://norse-mythology.org/gods-and-creatures/the-aesir-gods-and-goddesses/thor/
+source: Viking Ship Museum, Roskilde | https://vikingeskibsmuseet.dk/en/professions/education/viking-age-people/the-names-of-the-weekdays
+source: Wikipedia: Names of the days of the week | https://en.wikipedia.org/wiki/Names_of_the_days_of_the_week

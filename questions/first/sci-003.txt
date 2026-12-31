@@ -1,0 +1,8 @@
+question: Roughly how fast does light travel in a vacuum?
+answer: 300,000 km per second
+wrong: 30,000 km per second
+wrong: 3 million km per second
+wrong: 150,000 km per second
+why: It is exactly 299,792,458 metres per second, because the metre is now defined by how far light goes in 1/299,792,458 of a second.
+source: NIST: Meter | https://www.nist.gov/si-redefinition/meter
+source: Wikipedia: Speed of light | https://en.wikipedia.org/wiki/Speed_of_light

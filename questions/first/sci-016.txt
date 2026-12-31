@@ -1,0 +1,9 @@
+question: Who discovered penicillin in 1928?
+answer: Alexander Fleming
+wrong: Louis Pasteur
+wrong: Joseph Lister
+wrong: Marie Curie
+why: Fleming left a dish of bacteria on his bench when he went on holiday. Mould got in, and he saw that the bacteria did not grow normally near it.
+source: Science History Institute: Alexander Fleming | https://www.sciencehistory.org/education/scientific-biographies/alexander-fleming/
+source: PBS NewsHour: The first antibiotic | https://www.pbs.org/newshour/health/the-real-story-behind-the-worlds-first-antibiotic
+source: Wikipedia: Penicillin | https://en.wikipedia.org/wiki/Penicillin

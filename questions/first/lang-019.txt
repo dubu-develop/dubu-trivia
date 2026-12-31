@@ -1,0 +1,9 @@
+question: How many national languages does Switzerland have?
+answer: Four
+wrong: Two
+wrong: Three
+wrong: Five
+why: German, French, Italian and Romansh. Romansh, spoken by under 1% of Swiss, descends from the Latin of Roman soldiers.
+source: Swiss Foreign Ministry: Language | https://www.aboutswitzerland.eda.admin.ch/en/language
+source: Wikipedia: Languages of Switzerland | https://en.wikipedia.org/wiki/Languages_of_Switzerland
+source: Wikipedia: Romansh language | https://en.wikipedia.org/wiki/Romansh_language

@@ -1,0 +1,9 @@
+question: Which element has the chemical symbol Au?
+answer: Gold
+wrong: Silver
+wrong: Argon
+wrong: Aluminium
+why: Au comes from aurum, the Latin word for gold. Silver's Ag comes from the Latin argentum, which also gave Argentina its name.
+source: Royal Society of Chemistry: Gold | https://periodic-table.rsc.org/element/79/gold
+source: Babbel: South American country names | https://www.babbel.com/en/magazine/south-american-countries-etymology
+source: Wikipedia: Silver | https://en.wikipedia.org/wiki/Silver

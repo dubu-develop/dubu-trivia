@@ -1,0 +1,9 @@
+question: Who wrote One Hundred Years of Solitude?
+answer: Gabriel García Márquez
+wrong: Jorge Luis Borges
+wrong: Pablo Neruda
+wrong: Isabel Allende
+why: Set in the invented town of Macondo, the 1967 novel is a landmark of magical realism. He won the Nobel Prize in 1982.
+source: PBS NewsHour | https://www.pbs.org/newshour/arts/nobel-laureate-gabriel-garcia-marquez-dies-87
+source: Wikipedia: One Hundred Years of Solitude | https://en.wikipedia.org/wiki/One_Hundred_Years_of_Solitude
+source: Wikipedia: Gabriel García Márquez | https://en.wikipedia.org/wiki/Gabriel_Garc%C3%ADa_M%C3%A1rquez

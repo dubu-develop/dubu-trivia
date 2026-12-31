@@ -1,0 +1,8 @@
+question: Which artist released Thriller, the world's best-selling album as of 2021?
+answer: Michael Jackson
+wrong: Prince
+wrong: Madonna
+wrong: Whitney Houston
+why: Released in 1982, it has sold more than 67 million copies, according to Guinness World Records. Seven of its nine tracks were released as singles.
+source: Guinness World Records | https://www.guinnessworldrecords.com/world-records/70133-best-selling-album
+source: Wikipedia: Thriller (album) | https://en.wikipedia.org/wiki/Thriller_(album)

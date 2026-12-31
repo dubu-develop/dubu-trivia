@@ -1,0 +1,8 @@
+question: Which blood type is the universal donor for red blood cells?
+answer: O negative
+wrong: AB positive
+wrong: A negative
+wrong: B positive
+why: O negative red cells carry no A, B or RhD antigens, so almost anyone's immune system accepts them. AB positive people are the universal receivers.
+source: Cleveland Clinic: Blood types | https://my.clevelandclinic.org/health/body/21213-blood-types
+source: Wikipedia: Blood type | https://en.wikipedia.org/wiki/Blood_type

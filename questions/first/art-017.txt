@@ -1,0 +1,9 @@
+question: Who made the woodblock print The Great Wave off Kanagawa?
+answer: Katsushika Hokusai
+wrong: Utagawa Hiroshige
+wrong: Kitagawa Utamaro
+wrong: Sesshū Tōyō
+why: Made around 1831, it is part of his series Thirty-six Views of Mount Fuji. Look for the snow-capped mountain in the background.
+source: Yale University Art Gallery | https://artgallery.yale.edu/collections/objects/23167
+source: The Conversation | https://theconversation.com/how-hokusais-great-wave-came-into-the-world-77750
+source: Wikipedia: The Great Wave off Kanagawa | https://en.wikipedia.org/wiki/The_Great_Wave_off_Kanagawa

@@ -1,0 +1,9 @@
+question: What is the capital of Canada?
+answer: Ottawa
+wrong: Toronto
+wrong: Montreal
+wrong: Vancouver
+why: Queen Victoria chose Ottawa in 1857, partly because it lay on the border between the two halves of the colony, today's Ontario and Quebec, and was easy to defend.
+source: Historical Society of Ottawa | https://historicalsocietyottawa.ca/publications/ottawa-stories/momentous-events-in-the-city-s-life/queen-victoria-chooses-ottawa
+source: Government of Canada: Parliamentary Precinct | https://www.canada.ca/en/public-services-procurement/services/infrastructure-buildings/parliamentary-precinct/history.html
+source: Wikipedia: Ottawa | https://en.wikipedia.org/wiki/Ottawa

@@ -1,0 +1,9 @@
+question: What is the capital of Turkey?
+answer: Ankara
+wrong: Istanbul
+wrong: Izmir
+wrong: Bursa
+why: Ankara replaced Istanbul, the old Ottoman capital, on 13 October 1923, about two weeks before the Turkish Republic was proclaimed.
+source: Hurriyet Daily News: Ankara | https://www.hurriyetdailynews.com/ankara-marks-102-years-as-turkiyes-capital-with-official-ceremonies-214639
+source: Wikipedia: Ankara | https://en.wikipedia.org/wiki/Ankara
+source: Wikipedia: Istanbul | https://en.wikipedia.org/wiki/Istanbul

@@ -1,0 +1,9 @@
+question: What is unusual about the Basque language?
+answer: It is unrelated to any other living language
+wrong: It descends from Latin
+wrong: It is closely related to Finnish
+wrong: It is written in Cyrillic
+why: Linguists call it an isolate. An early form was probably spoken near today's Basque Country before Indo-European languages reached Western Europe.
+source: Omniglot: Basque | https://www.omniglot.com/writing/basque.htm
+source: Discover Magazine: The Basques | https://www.discovermagazine.com/the-basques-may-not-be-who-we-think-they-are-1198
+source: Wikipedia: Basque language | https://en.wikipedia.org/wiki/Basque_language

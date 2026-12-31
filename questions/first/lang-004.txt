@@ -1,0 +1,8 @@
+question: What does the German word "Schadenfreude" mean?
+answer: Pleasure at someone else's misfortune
+wrong: Fear of being happy
+wrong: Longing for home
+wrong: Sadness after a holiday
+why: It joins Schaden, "harm", and Freude, "joy". English has used it since the 1800s and still has no common single word of its own for the feeling.
+source: American Heritage Dictionary: schadenfreude | https://ahdictionary.com/word/search.html?q=schadenfreude
+source: Wikipedia: Schadenfreude | https://en.wikipedia.org/wiki/Schadenfreude

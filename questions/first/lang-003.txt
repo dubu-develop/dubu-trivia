@@ -1,0 +1,8 @@
+question: What is a word that reads the same backwards and forwards?
+answer: Palindrome
+wrong: Anagram
+wrong: Homophone
+wrong: Oxymoron
+why: From Greek palin, "again", and dromos, "running". "Racecar" and "level" are examples.
+source: American Heritage Dictionary: palindrome | https://ahdictionary.com/word/search.html?q=palindrome
+source: Wikipedia: Palindrome | https://en.wikipedia.org/wiki/Palindrome

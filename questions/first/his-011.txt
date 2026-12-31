@@ -1,0 +1,8 @@
+question: Which script did the Rosetta Stone help scholars decode?
+answer: Egyptian hieroglyphs
+wrong: Linear B
+wrong: Cuneiform
+wrong: Maya glyphs
+why: It carries the same decree in hieroglyphs, Demotic and Greek. Jean-François Champollion cracked it in 1822.
+source: National Geographic: Rosetta Stone | https://www.nationalgeographic.com/history/article/how-the-rosetta-stone-unlocked-the-secrets-of-ancient-civilizations
+source: Wikipedia: Rosetta Stone | https://en.wikipedia.org/wiki/Rosetta_Stone

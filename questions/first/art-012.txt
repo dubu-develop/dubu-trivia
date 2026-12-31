@@ -1,0 +1,8 @@
+question: Salvador Dalí is best known as a painter of which art movement?
+answer: Surrealism
+wrong: Cubism
+wrong: Impressionism
+wrong: Dada
+why: His 1931 painting The Persistence of Memory, with its melting clocks, hangs in New York's Museum of Modern Art.
+source: The Art Story: Salvador Dalí | https://www.theartstory.org/artist/dali-salvador/
+source: Wikipedia: The Persistence of Memory | https://en.wikipedia.org/wiki/The_Persistence_of_Memory

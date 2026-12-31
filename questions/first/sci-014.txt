@@ -1,0 +1,8 @@
+question: Which living animals are humans' closest relatives?
+answer: Chimpanzees and bonobos
+wrong: Gorillas
+wrong: Orangutans
+wrong: Gibbons
+why: Where our DNA can be compared directly, it is about 99% the same as theirs. Our lineages split roughly 6 to 8 million years ago.
+source: Smithsonian: Genetics | https://humanorigins.si.edu/evidence/genetics
+source: NHGRI: Chimp genome comparison | https://www.genome.gov/15515096/2005-release-new-genome-comparison-finds-chimps-humans-very-similar-at-dna-level

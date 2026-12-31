@@ -1,0 +1,7 @@
+question: Which band released "Smells Like Teen Spirit" in 1991?
+answer: Nirvana
+wrong: Pearl Jam
+wrong: Soundgarden
+wrong: Foo Fighters
+why: The title came from graffiti by Kathleen Hanna. Teen Spirit was a deodorant, which Kurt Cobain did not know at the time.
+source: Wikipedia: Smells Like Teen Spirit | https://en.wikipedia.org/wiki/Smells_Like_Teen_Spirit

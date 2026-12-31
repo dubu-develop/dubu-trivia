@@ -1,0 +1,8 @@
+question: Who killed Medusa?
+answer: Perseus
+wrong: Theseus
+wrong: Heracles
+wrong: Jason
+why: He looked only at her reflection in a polished shield from Athena, since meeting her gaze would turn him to stone.
+source: Theoi: Gorgones | https://www.theoi.com/Pontios/Gorgones.html
+source: Wikipedia: Medusa | https://en.wikipedia.org/wiki/Medusa

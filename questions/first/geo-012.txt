@@ -1,0 +1,9 @@
+question: What is the deepest lake in the world?
+answer: Lake Baikal
+wrong: Lake Tanganyika
+wrong: Lake Superior
+wrong: Crater Lake
+why: Siberia's Baikal is about 1,640 m deep and holds around a fifth of the world's unfrozen fresh surface water.
+source: Guinness World Records: Deepest lake | https://www.guinnessworldrecords.com/world-records/deepest-lake
+source: WorldAtlas: Deepest lakes | https://www.worldatlas.com/lakes/the-10-deepest-lakes-in-the-world.html
+source: Wikipedia: Lake Baikal | https://en.wikipedia.org/wiki/Lake_Baikal

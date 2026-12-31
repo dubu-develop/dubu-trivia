@@ -1,0 +1,7 @@
+question: What did Prometheus steal from the gods to give to humans?
+answer: Fire
+wrong: The Golden Fleece
+wrong: Ambrosia
+wrong: A lightning bolt
+why: Zeus chained him to a rock where an eagle ate his liver each day, and it grew back each night.
+source: Theoi: Prometheus | https://www.theoi.com/Titan/TitanPrometheus.html

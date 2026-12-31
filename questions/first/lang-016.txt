@@ -1,0 +1,9 @@
+question: Which language of the Americas did the word "avocado" originally come from?
+answer: Nahuatl
+wrong: Quechua
+wrong: Taíno
+wrong: Tupi
+why: Nahuatl, the language of the Aztecs, called the fruit ahuacatl. Guacamole joins that word with molli, "sauce".
+source: Wordorigins.org: avocado, guacamole | https://www.wordorigins.org/big-list-entries/avocado-guacamole
+source: American Heritage Dictionary: avocado | https://ahdictionary.com/word/search.html?q=avocado
+source: Wikipedia: Nahuatl | https://en.wikipedia.org/wiki/Nahuatl

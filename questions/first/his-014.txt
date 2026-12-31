@@ -1,0 +1,8 @@
+question: Which Roman city was buried by Mount Vesuvius in AD 79?
+answer: Pompeii
+wrong: Ostia
+wrong: Carthage
+wrong: Syracuse
+why: Its neighbour Herculaneum was buried too. The ash preserved bread, graffiti and the hollow shapes of people.
+source: History.com: Pompeii | https://www.history.com/articles/pompeii
+source: Wikipedia: Pompeii | https://en.wikipedia.org/wiki/Pompeii

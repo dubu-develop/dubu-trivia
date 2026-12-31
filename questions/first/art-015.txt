@@ -1,0 +1,8 @@
+question: The Impressionist movement was named after a painting by whom?
+answer: Claude Monet
+wrong: Pierre-Auguste Renoir
+wrong: Edgar Degas
+wrong: Édouard Manet
+why: A critic mocked Monet's Impression, Sunrise (1872), and the painters adopted his insult as their name.
+source: Sotheby's: The Impressionists | https://www.sothebys.com/en/articles/the-impressionists-7-things-you-need-to-know?locale=en
+source: Wikipedia: Impressionism | https://en.wikipedia.org/wiki/Impressionism

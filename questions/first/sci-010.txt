@@ -1,0 +1,8 @@
+question: Which of these mammals lays eggs?
+answer: Platypus
+wrong: Sugar glider
+wrong: Pangolin
+wrong: Armadillo
+why: The platypus and the four species of echidna are the only living monotremes, mammals that lay eggs. They still feed their young milk.
+source: Australian Museum: Platypus | https://australian.museum/learn/animals/mammals/platypus/
+source: Wikipedia: Monotreme | https://en.wikipedia.org/wiki/Monotreme

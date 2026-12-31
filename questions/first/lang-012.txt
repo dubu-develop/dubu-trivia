@@ -1,0 +1,9 @@
+question: What does "e.g." stand for?
+answer: Exempli gratia
+wrong: Et genera
+wrong: Ergo generalis
+wrong: Exemplum generale
+why: Latin for "for the sake of example". Its cousin "i.e." is id est, "that is".
+source: American Heritage Dictionary: e.g. | https://ahdictionary.com/word/search.html?q=e.g.
+source: American Heritage Dictionary: i.e. | https://ahdictionary.com/word/search.html?q=i.e.
+source: Wikipedia: List of Latin phrases (E) | https://en.wikipedia.org/wiki/List_of_Latin_phrases_(E)

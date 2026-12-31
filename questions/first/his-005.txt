@@ -1,0 +1,9 @@
+question: Which of the Seven Wonders of the Ancient World still stands?
+answer: Great Pyramid of Giza
+wrong: Colossus of Rhodes
+wrong: Hanging Gardens of Babylon
+wrong: Lighthouse of Alexandria
+why: It is also the oldest of the seven, built around 2600 BC, and was the tallest human-made structure for thousands of years.
+source: Discover Magazine | https://www.discovermagazine.com/planet-earth/the-oldest-ancient-wonder-still-exists-today-4-500-years-later
+source: History.com: Seven Wonders | https://www.history.com/articles/seven-wonders-of-the-ancient-world
+source: Wikipedia: Great Pyramid of Giza | https://en.wikipedia.org/wiki/Great_Pyramid_of_Giza

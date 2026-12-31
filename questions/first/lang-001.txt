@@ -1,0 +1,9 @@
+question: As of 2026, which language has the most native speakers?
+answer: Mandarin Chinese
+wrong: Spanish
+wrong: English
+wrong: Hindi
+why: Mandarin has over 900 million native speakers. English has the most speakers overall once you count second-language learners.
+source: CLI: Most spoken languages | https://studycli.org/learn-chinese/most-spoken-languages-in-world/
+source: Mental Floss: Most spoken languages | https://www.mentalfloss.com/language/most-spoken-languages-world
+source: Wikipedia: Languages by total speakers | https://en.wikipedia.org/wiki/List_of_languages_by_total_number_of_speakers

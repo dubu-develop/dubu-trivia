@@ -1,0 +1,8 @@
+question: How long did the Hundred Years' War actually last?
+answer: 116 years
+wrong: 100 years
+wrong: 99 years
+wrong: 120 years
+why: It ran from 1337 to 1453 between England and France, with long truces in between.
+source: History.com: Hundred Years' War | https://www.history.com/topics/european-history/hundred-years-war
+source: Wikipedia: Hundred Years' War | https://en.wikipedia.org/wiki/Hundred_Years%27_War

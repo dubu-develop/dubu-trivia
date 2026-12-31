@@ -1,0 +1,9 @@
+question: Who was the last active ruler of Ptolemaic Egypt?
+answer: Cleopatra VII
+wrong: Nefertiti
+wrong: Hatshepsut
+wrong: Ramesses II
+why: Cleopatra lived closer in time to the Moon landing than to the building of the Great Pyramid.
+source: Wikipedia: Cleopatra | https://en.wikipedia.org/wiki/Cleopatra
+source: History.com: Cleopatra | https://www.history.com/articles/cleopatra
+source: WorldAtlas | https://www.worldatlas.com/articles/so-cleopatra-lived-closer-in-time-to-the-first-lunar-landing-than-the-great-pyramids.html

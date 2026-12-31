@@ -1,0 +1,9 @@
+question: What is the smallest country in the world by area?
+answer: Vatican City
+wrong: Monaco
+wrong: San Marino
+wrong: Liechtenstein
+why: Vatican City covers less than half a square kilometre and lies entirely inside the city of Rome.
+source: Guinness World Records: Smallest country | https://www.guinnessworldrecords.com/world-records/smallest-country
+source: History.com: Smallest country | https://www.history.com/articles/what-is-the-smallest-country-in-the-world
+source: Wikipedia: Vatican City | https://en.wikipedia.org/wiki/Vatican_City

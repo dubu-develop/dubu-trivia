@@ -1,0 +1,9 @@
+question: Which country was the painter Frida Kahlo from?
+answer: Mexico
+wrong: Spain
+wrong: Argentina
+wrong: Cuba
+why: About a third of her paintings are self-portraits. "I paint myself because I am so often alone," she said.
+source: Wikipedia: Frida Kahlo | https://en.wikipedia.org/wiki/Frida_Kahlo
+source: Art Gallery of New South Wales | https://www.artgallery.nsw.gov.au/artboards/frida-kahlo-diego-rivera/self-and-identity/
+source: Schirn Kunsthalle Frankfurt | https://www.schirn.de/en/magazine/context/2020/fantastische_frauen/frida_kahlo_in_10_facts/

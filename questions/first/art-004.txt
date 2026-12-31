@@ -1,0 +1,9 @@
+question: Which Shakespeare play contains the line "To be, or not to be"?
+answer: Hamlet
+wrong: Macbeth
+wrong: King Lear
+wrong: Othello
+why: Hamlet is Shakespeare's longest play, at around 4,000 lines.
+source: Folger: famous quotes from Hamlet | https://www.folger.edu/blogs/shakespeare-and-beyond/famous-quotes-from-hamlet/
+source: Folger Shakespeare Library: FAQ | https://www.folger.edu/explore/shakespeares-works/frequently-asked-questions/
+source: Guinness World Records | https://www.guinnessworldrecords.com/world-records/69571-longest-shakespeare-play

@@ -1,0 +1,7 @@
+question: What does a pangram contain?
+answer: Every letter of the alphabet
+wrong: No letter e
+wrong: The same word twice
+wrong: Only vowels
+why: "The quick brown fox jumps over the lazy dog" is the classic, long used to test typewriters and fonts.
+source: Wikipedia: The quick brown fox | https://en.wikipedia.org/wiki/The_quick_brown_fox_jumps_over_the_lazy_dog

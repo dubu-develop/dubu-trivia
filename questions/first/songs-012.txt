@@ -1,0 +1,8 @@
+question: Who released the 2024 hit "Espresso"?
+answer: Sabrina Carpenter
+wrong: Olivia Rodrigo
+wrong: Chappell Roan
+wrong: Billie Eilish
+why: It became one of the defining songs of summer 2024 and won a Grammy for Best Pop Solo Performance.
+source: Wikipedia: Espresso (song) | https://en.wikipedia.org/wiki/Espresso_(song)
+source: Wikipedia: 67th Annual Grammy Awards | https://en.wikipedia.org/wiki/67th_Annual_Grammy_Awards

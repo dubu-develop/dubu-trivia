@@ -1,0 +1,8 @@
+question: Which Greek city-state sent 300 soldiers under King Leonidas to Thermopylae?
+answer: Sparta
+wrong: Athens
+wrong: Corinth
+wrong: Thebes
+why: In 480 BC the Spartans and several thousand other Greeks held the pass against the Persians for three days.
+source: National Geographic: Thermopylae | https://www.nationalgeographic.com/history/history-magazine/article/betrayal-crushed-spartas-last-stand-at-the-battle-of-thermopylae
+source: Wikipedia: Battle of Thermopylae | https://en.wikipedia.org/wiki/Battle_of_Thermopylae

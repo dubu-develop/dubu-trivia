@@ -1,0 +1,8 @@
+question: Which planet is the hottest?
+answer: Venus
+wrong: Mercury
+wrong: Mars
+wrong: Jupiter
+why: Mercury is closer to the Sun, but Venus's thick carbon dioxide atmosphere traps heat, keeping its surface around 465 °C.
+source: NASA: Venus facts | https://science.nasa.gov/venus/venus-facts/
+source: Wikipedia: Venus | https://en.wikipedia.org/wiki/Venus

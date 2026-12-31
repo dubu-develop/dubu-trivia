@@ -1,0 +1,8 @@
+question: In which country is Mount Kilimanjaro?
+answer: Tanzania
+wrong: Kenya
+wrong: Uganda
+wrong: Ethiopia
+why: At 5,895 m it is Africa's highest mountain, and the tallest free-standing mountain on land.
+source: NASA: Mount Kilimanjaro | https://science.nasa.gov/earth/earth-observatory/mount-kilimanjaro-tanzania-2720/
+source: Wikipedia: Mount Kilimanjaro | https://en.wikipedia.org/wiki/Mount_Kilimanjaro

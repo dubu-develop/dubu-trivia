@@ -1,0 +1,7 @@
+question: Who is the sun goddess in Japanese Shinto?
+answer: Amaterasu
+wrong: Izanami
+wrong: Susanoo
+wrong: Inari
+why: When her storm-god brother Susanoo upset her, she hid in a cave and plunged the world into darkness. The imperial family traditionally claims descent from her.
+source: Wikipedia: Amaterasu | https://en.wikipedia.org/wiki/Amaterasu

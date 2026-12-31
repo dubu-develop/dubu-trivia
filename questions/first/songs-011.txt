@@ -1,0 +1,9 @@
+question: Who wrote and recorded "Johnny B. Goode" (1958)?
+answer: Chuck Berry
+wrong: Little Richard
+wrong: Elvis Presley
+wrong: Buddy Holly
+why: It travels beyond the solar system: the song is on the Golden Record carried by the Voyager probes, launched in 1977.
+source: NASA: Golden Record sounds and music | https://science.nasa.gov/mission/voyager/golden-record-contents/sounds/
+source: NASA: Chuck Berry and Carl Sagan | https://science.nasa.gov/resource/chuck-berry-and-carl-sagan/
+source: Wikipedia: Johnny B. Goode | https://en.wikipedia.org/wiki/Johnny_B._Goode

@@ -1,0 +1,8 @@
+question: According to UN estimates, which country had the largest population in 2024?
+answer: India
+wrong: China
+wrong: United States
+wrong: Indonesia
+why: India passed China in 2023. For 2024 the United Nations put India at about 1.45 billion people and China at about 1.41 billion.
+source: Our World in Data: UN population revision 2024 | https://ourworldindata.org/un-population-2024-revision
+source: Onmanorama: UN population report 2024 | https://www.onmanorama.com/news/world/2024/07/12/india-remain-most-populous-country-world-throughout-century-states-un-report.html

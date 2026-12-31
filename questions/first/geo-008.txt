@@ -1,0 +1,8 @@
+question: Which country has the most lakes?
+answer: Canada
+wrong: Finland
+wrong: Russia
+wrong: United States
+why: About 62% of the world's lakes larger than 10 hectares are in Canada. Many were left behind when glaciers melted at the end of the last ice age.
+source: Canadian Space Agency: Global lake map | https://www.asc-csa.gc.ca/eng/multimedia/search/image/17643
+source: WorldAtlas: Country with the most lakes | https://www.worldatlas.com/lakes/which-country-has-the-most-lakes-in-the-world.html

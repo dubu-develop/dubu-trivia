@@ -1,0 +1,9 @@
+question: What is Ecuador named after?
+answer: The equator
+wrong: A Spanish explorer
+wrong: A volcano
+wrong: An Inca ruler
+why: Ecuador is Spanish for "equator", which crosses the country just north of Quito.
+source: Babbel: South American country names | https://www.babbel.com/en/magazine/south-american-countries-etymology
+source: Wikipedia: Ecuador | https://en.wikipedia.org/wiki/Ecuador
+source: Wikipedia: Quito | https://en.wikipedia.org/wiki/Quito

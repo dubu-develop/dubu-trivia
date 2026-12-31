@@ -1,0 +1,8 @@
+question: Which moon has a thick atmosphere and lakes of liquid methane?
+answer: Titan
+wrong: Europa
+wrong: Io
+wrong: Triton
+why: Saturn's Titan is the only place besides Earth known to have stable liquid on its surface. The Huygens probe landed there in 2005.
+source: NASA: Titan facts | https://science.nasa.gov/saturn/moons/titan/facts/
+source: Wikipedia: Titan (moon) | https://en.wikipedia.org/wiki/Titan_(moon)

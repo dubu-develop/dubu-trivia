@@ -1,0 +1,8 @@
+question: Which gas makes up most of Earth's atmosphere?
+answer: Nitrogen
+wrong: Oxygen
+wrong: Argon
+wrong: Carbon dioxide
+why: Nitrogen is about 78% of the air, oxygen about 21%, and argon most of the last 1%.
+source: NOAA JetStream: Atmosphere | https://www.noaa.gov/jetstream/atmosphere
+source: Wikipedia: Atmosphere of Earth | https://en.wikipedia.org/wiki/Atmosphere_of_Earth

@@ -1,0 +1,9 @@
+question: How many labours did Heracles perform?
+answer: Twelve
+wrong: Ten
+wrong: Seven
+wrong: Nine
+why: He was first set ten, but two were not counted, one because he had help and one because he was paid, so two more were added.
+source: Theoi: Apollodorus, Library 2 | https://www.theoi.com/Text/Apollodorus2.html
+source: Perseus Project, Tufts University | https://www.perseus.tufts.edu/Herakles/labors.html
+source: Wikipedia: Labours of Hercules | https://en.wikipedia.org/wiki/Labours_of_Hercules

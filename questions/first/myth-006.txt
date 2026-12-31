@@ -1,0 +1,9 @@
+question: Which Hindu god has the head of an elephant?
+answer: Ganesha
+wrong: Hanuman
+wrong: Vishnu
+wrong: Shiva
+why: Ganesha is the remover of obstacles, so people pray to him at the start of new ventures. Hanuman is the monkey god.
+source: Los Angeles County Museum of Art: Ganesha | https://collections.lacma.org/object/31563
+source: Wikipedia: Ganesha | https://en.wikipedia.org/wiki/Ganesha
+source: Denver Art Museum: Monkey God (Hanuman) | https://www.denverartmuseum.org/en/object/1991.1012

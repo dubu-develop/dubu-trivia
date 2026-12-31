@@ -1,0 +1,9 @@
+question: Which group had a hit with "Dancing Queen" (1976)?
+answer: ABBA
+wrong: Bee Gees
+wrong: Boney M.
+wrong: Roxette
+why: The Swedish group first became famous by winning Eurovision in 1974 with "Waterloo".
+source: PBS NewsHour | https://www.pbs.org/newshour/arts/40-years-ago-people-took-chance-abba
+source: Wikipedia: Dancing Queen | https://en.wikipedia.org/wiki/Dancing_Queen
+source: Wikipedia: ABBA | https://en.wikipedia.org/wiki/ABBA

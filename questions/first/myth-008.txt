@@ -1,0 +1,8 @@
+question: Who is the hero of the ancient Mesopotamian epic that includes a great flood story?
+answer: Gilgamesh
+wrong: Enkidu
+wrong: Marduk
+wrong: Hammurabi
+why: The Epic of Gilgamesh is one of the oldest surviving works of literature. Enkidu is his wild-man best friend.
+source: Wikipedia: Epic of Gilgamesh | https://en.wikipedia.org/wiki/Epic_of_Gilgamesh
+source: Yale University Press: John Carey | https://yalebooks.yale.edu/?p=9424

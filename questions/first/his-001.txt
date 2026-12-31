@@ -1,0 +1,8 @@
+question: In which year did the Berlin Wall fall?
+answer: 1989
+wrong: 1991
+wrong: 1987
+wrong: 1985
+why: It opened on 9 November 1989 after an East German spokesman mistakenly announced that new travel rules applied "immediately".
+source: German Federal Government | https://www.bundesregierung.de/breg-en/service/the-day-berlin-wall-fell-in-november-1989-404490
+source: Wikipedia: Fall of the Berlin Wall | https://en.wikipedia.org/wiki/Fall_of_the_Berlin_Wall

@@ -1,0 +1,9 @@
+question: Who released "Rolling in the Deep" (2010)?
+answer: Adele
+wrong: Amy Winehouse
+wrong: Duffy
+wrong: Florence + the Machine
+why: It opened her album 21, which was the world's best-selling album of both 2011 and 2012.
+source: Wikipedia: Rolling in the Deep | https://en.wikipedia.org/wiki/Rolling_in_the_Deep
+source: Guinness World Records | https://www.guinnessworldrecords.com/world-records/107840-first-album-to-top-the-global-chart-for-two-consecutive-years
+source: Wikipedia: 21 (Adele album) | https://en.wikipedia.org/wiki/21_(Adele_album)

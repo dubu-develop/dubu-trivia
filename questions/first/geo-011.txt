@@ -1,0 +1,9 @@
+question: Which river flows through Baghdad?
+answer: Tigris
+wrong: Euphrates
+wrong: Jordan
+wrong: Nile
+why: The Tigris and Euphrates frame Mesopotamia, Greek for "the land between the rivers".
+source: EBSCO: Baghdad | https://www.ebsco.com/research-starters/geography-and-cartography/baghdad-iraq
+source: Livius: Mesopotamia | https://www.livius.org/articles/place/mesopotamia/
+source: Wikipedia: Mesopotamia | https://en.wikipedia.org/wiki/Mesopotamia

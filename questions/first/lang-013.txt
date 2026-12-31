@@ -1,0 +1,8 @@
+question: Hangul is the alphabet of which language?
+answer: Korean
+wrong: Japanese
+wrong: Mongolian
+wrong: Vietnamese
+why: King Sejong the Great introduced it in 1443, because Chinese characters were hard to learn and few people could read. South Korea celebrates Hangul Day on 9 October.
+source: Wikipedia: Hangul | https://en.wikipedia.org/wiki/Hangul
+source: Wikipedia: Hangul Day | https://en.wikipedia.org/wiki/Hangul_Day

@@ -1,0 +1,9 @@
+question: What does "a cappella" mean?
+answer: Singing without instruments
+wrong: Singing very fast
+wrong: Singing softly
+wrong: Singing alone
+why: Italian for "in the manner of the chapel", since much early church music was sung by voices alone.
+source: Wisconsin Union, University of Wisconsin | https://union.wisc.edu/visit/wisconsin-union-theater/the-green-room/a-cappella-music
+source: Wiktionary: a cappella | https://en.wiktionary.org/wiki/a_cappella
+source: Wikipedia: A cappella | https://en.wikipedia.org/wiki/A_cappella

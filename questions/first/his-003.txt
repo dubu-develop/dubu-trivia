@@ -1,0 +1,8 @@
+question: In which year was Magna Carta sealed?
+answer: 1215
+wrong: 1066
+wrong: 1415
+wrong: 1314
+why: King John sealed it at Runnymede to make peace with rebel barons. Most of its clauses were later repealed, but its idea of limits on the king lasted.
+source: History.com: Magna Carta | https://www.history.com/topics/british-history/magna-carta
+source: Wikipedia: Magna Carta | https://en.wikipedia.org/wiki/Magna_Carta

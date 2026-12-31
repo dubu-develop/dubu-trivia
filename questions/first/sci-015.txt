@@ -1,0 +1,8 @@
+question: What is the largest animal known to have ever lived?
+answer: Blue whale
+wrong: African elephant
+wrong: Whale shark
+wrong: Argentinosaurus
+why: Blue whales can grow to about 30 metres and weigh 150 tonnes or more, which makes them heavier than any known dinosaur.
+source: NOAA Fisheries: Blue whale | https://www.fisheries.noaa.gov/species/blue-whale
+source: Wikipedia: Blue whale | https://en.wikipedia.org/wiki/Blue_whale

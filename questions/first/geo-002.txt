@@ -1,0 +1,8 @@
+question: What is the capital of Australia?
+answer: Canberra
+wrong: Sydney
+wrong: Melbourne
+wrong: Perth
+why: Canberra was purpose-built as a compromise between Sydney and Melbourne. Its plan came from two architects from Chicago, Walter Burley Griffin and Marion Mahony Griffin.
+source: Remitly: Capital of Australia | https://www.remitly.com/blog/en-au/lifestyle-culture/capital-of-australia/
+source: Wikipedia: Canberra | https://en.wikipedia.org/wiki/Canberra

@@ -1,0 +1,8 @@
+question: How many lines make up a standard musical staff?
+answer: Five
+wrong: Four
+wrong: Six
+wrong: Seven
+why: Notes sit on the lines and in the spaces between. Gregorian chant was often written on a four-line staff.
+source: Lumen Learning: Neume | https://courses.lumenlearning.com/suny-musicappreciationtheory/chapter/neume/
+source: Wikipedia: Staff (music) | https://en.wikipedia.org/wiki/Staff_(music)

@@ -1,0 +1,8 @@
+question: Who released "Imagine" in 1971?
+answer: John Lennon
+wrong: Paul McCartney
+wrong: Bob Dylan
+wrong: Elton John
+why: Lennon later said Yoko Ono deserved a co-writing credit, and US music publishers named her as co-writer in 2017.
+source: PBS NewsHour | https://www.pbs.org/newshour/arts/46-years-later-yoko-ono-gets-songwriting-credit-john-lennon-imagine
+source: Wikipedia: Imagine (song) | https://en.wikipedia.org/wiki/Imagine_(song)

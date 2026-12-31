@@ -1,0 +1,8 @@
+question: What is the word for a word that imitates a sound, like "buzz"?
+answer: Onomatopoeia
+wrong: Alliteration
+wrong: Metaphor
+wrong: Assonance
+why: From Greek for "making names". Animal sounds vary by language: a Japanese dog says "wan wan".
+source: American Heritage Dictionary: onomatopoeia | https://ahdictionary.com/word/search.html?q=onomatopoeia
+source: Wikipedia: Onomatopoeia | https://en.wikipedia.org/wiki/Onomatopoeia

@@ -1,0 +1,7 @@
+question: Which Greek hero could only be wounded in his heel?
+answer: Achilles
+wrong: Hector
+wrong: Perseus
+wrong: Odysseus
+why: His mother Thetis dipped him in the River Styx, holding him by one heel. That gave us the Achilles tendon.
+source: Wikipedia: Achilles' heel | https://en.wikipedia.org/wiki/Achilles%27_heel

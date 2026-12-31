@@ -1,0 +1,9 @@
+question: The word "ketchup" probably comes from a word for what?
+answer: A fish sauce in Hokkien Chinese
+wrong: A tomato dish in Spanish
+wrong: A spice paste in Hindi
+wrong: A pepper soup in Turkish
+why: Early ketchups in Britain were made from mushrooms, walnuts or oysters. Tomato ketchup took over in the 1800s.
+source: American Heritage Dictionary: ketchup | https://ahdictionary.com/word/search.html?q=ketchup
+source: Wordorigins.org: ketchup | https://www.wordorigins.org/big-list-entries/ketchup-catsup
+source: Wikipedia: Ketchup | https://en.wikipedia.org/wiki/Ketchup

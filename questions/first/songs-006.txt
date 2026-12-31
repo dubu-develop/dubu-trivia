@@ -1,0 +1,8 @@
+question: Who released "Blinding Lights" (2019)?
+answer: The Weeknd
+wrong: Dua Lipa
+wrong: Harry Styles
+wrong: Drake
+why: In 2021 Billboard named it the top Hot 100 song of all time, based on its long run on the chart.
+source: uDiscover Music | https://www.udiscovermusic.com/news/the-weeknd-blinding-lights-billboard-hot-100-best-songs-all-time
+source: Wikipedia: Blinding Lights | https://en.wikipedia.org/wiki/Blinding_Lights

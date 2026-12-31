@@ -1,0 +1,7 @@
+question: Who created the language Esperanto in 1887?
+answer: L. L. Zamenhof
+wrong: J. R. R. Tolkien
+wrong: Noah Webster
+wrong: Samuel Johnson
+why: He published under the pen name Doktoro Esperanto, "Doctor One-Who-Hopes", and the name stuck to the language.
+source: Wikipedia: L. L. Zamenhof | https://en.wikipedia.org/wiki/L._L._Zamenhof

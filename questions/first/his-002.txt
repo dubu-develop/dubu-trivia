@@ -1,0 +1,9 @@
+question: Who was the first Roman emperor?
+answer: Augustus
+wrong: Julius Caesar
+wrong: Nero
+wrong: Caligula
+why: Julius Caesar was dictator but never emperor. His adopted heir Octavian became Augustus in 27 BC, and August is named after him.
+source: History.com: Augustus | https://www.history.com/articles/emperor-augustus
+source: Wikipedia: Augustus | https://en.wikipedia.org/wiki/Augustus
+source: Wikipedia: Julius Caesar | https://en.wikipedia.org/wiki/Julius_Caesar

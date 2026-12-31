@@ -1,0 +1,9 @@
+question: Who composed the opera The Magic Flute?
+answer: Wolfgang Amadeus Mozart
+wrong: Giuseppe Verdi
+wrong: Richard Wagner
+wrong: Giacomo Puccini
+why: It premiered in Vienna in 1791, about two months before Mozart died at 35.
+source: Royal Ballet and Opera | https://www.rbo.org.uk/opera-essentials-the-magic-flute
+source: Wikipedia: The Magic Flute | https://en.wikipedia.org/wiki/The_Magic_Flute
+source: Wikipedia: Wolfgang Amadeus Mozart | https://en.wikipedia.org/wiki/Wolfgang_Amadeus_Mozart

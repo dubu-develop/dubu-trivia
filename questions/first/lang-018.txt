@@ -1,0 +1,8 @@
+question: What did Georges Perec leave out of his 1969 novel La Disparition?
+answer: The letter e
+wrong: Every verb
+wrong: All punctuation
+wrong: The letter a
+why: A text that avoids a letter is a lipogram. The English translation, A Void, also has no e.
+source: Wikipedia: A Void | https://en.wikipedia.org/wiki/A_Void
+source: Wikipedia: Lipogram | https://en.wikipedia.org/wiki/Lipogram

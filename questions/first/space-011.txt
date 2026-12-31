@@ -1,0 +1,8 @@
+question: Between which two planets is the main asteroid belt?
+answer: Mars and Jupiter
+wrong: Earth and Mars
+wrong: Jupiter and Saturn
+wrong: Venus and Earth
+why: Despite popular images, it is mostly empty space: all its asteroids together have less mass than our Moon.
+source: NASA: Asteroid facts | https://science.nasa.gov/solar-system/asteroids/facts/
+source: Wikipedia: Asteroid belt | https://en.wikipedia.org/wiki/Asteroid_belt

@@ -1,0 +1,9 @@
+question: As of 2026, which planet has the most known moons?
+answer: Saturn
+wrong: Jupiter
+wrong: Uranus
+wrong: Neptune
+why: Astronomers announced 128 new moons of Saturn in March 2025 alone. By mid-2026 it had more than 280, while Jupiter, in second place, had 115.
+source: NASA: Moons of Saturn | https://science.nasa.gov/saturn/moons/
+source: University of British Columbia: 128 moons | https://news.ubc.ca/2025/03/saturn-128-new-moons/
+source: NASA: Moons of Jupiter | https://science.nasa.gov/jupiter/jupiter-moons/

@@ -1,0 +1,8 @@
+question: In which year was Pluto reclassified as a dwarf planet?
+answer: 2006
+wrong: 1999
+wrong: 2010
+wrong: 2001
+why: The International Astronomical Union decided a planet must have cleared its orbit of other objects, which Pluto has not.
+source: NASA: Pluto facts | https://science.nasa.gov/dwarf-planets/pluto/facts/
+source: Wikipedia: IAU definition of planet | https://en.wikipedia.org/wiki/IAU_definition_of_planet

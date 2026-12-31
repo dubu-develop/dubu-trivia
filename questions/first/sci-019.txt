@@ -1,0 +1,8 @@
+question: Which colour of visible light has the longest wavelength?
+answer: Red
+wrong: Violet
+wrong: Green
+wrong: Blue
+why: Red is around 700 nanometres. The sky looks blue because air scatters short blue wavelengths far more than long red ones.
+source: NASA: Visible light | https://science.nasa.gov/ems/09_visiblelight/
+source: NASA Space Place: Why is the sky blue? | https://spaceplace.nasa.gov/blue-sky/en/

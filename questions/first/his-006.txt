@@ -1,0 +1,9 @@
+question: Which empire was ruled from the city of Cusco?
+answer: Inca
+wrong: Aztec
+wrong: Maya
+wrong: Olmec
+why: The Inca called their empire Tawantinsuyu, roughly "land of four parts", and linked it with about 40,000 km of roads.
+source: Smithsonian American Indian Magazine | https://www.americanindianmagazine.org/story/great-inka-road
+source: Wikipedia: Inca Empire | https://en.wikipedia.org/wiki/Inca_Empire
+source: Wikipedia: Inca road system | https://en.wikipedia.org/wiki/Inca_road_system

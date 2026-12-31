@@ -1,0 +1,8 @@
+question: In Greek myth, who opened the container that released evils into the world?
+answer: Pandora
+wrong: Psyche
+wrong: Persephone
+wrong: Medusa
+why: In the original Greek it was a large jar, a pithos. It became a "box" after Erasmus mistranslated it in the 1500s. Hope stayed inside.
+source: Theoi: Pandora | https://www.theoi.com/Heroine/Pandora.html
+source: Wikipedia: Pandora's box | https://en.wikipedia.org/wiki/Pandora%27s_box

@@ -1,0 +1,9 @@
+question: Who founded the Mongol Empire?
+answer: Genghis Khan
+wrong: Kublai Khan
+wrong: Tamerlane
+wrong: Attila
+why: It became the largest connected land empire in history. Kublai Khan, his grandson, founded China's Yuan dynasty.
+source: National Geographic: Mongols | https://www.nationalgeographic.com/culture/article/mongols
+source: Wikipedia: Mongol Empire | https://en.wikipedia.org/wiki/Mongol_Empire
+source: Wikipedia: Kublai Khan | https://en.wikipedia.org/wiki/Kublai_Khan

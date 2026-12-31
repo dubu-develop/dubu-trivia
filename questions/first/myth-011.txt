@@ -1,0 +1,7 @@
+question: Who flew too close to the sun on wings of feathers and wax?
+answer: Icarus
+wrong: Daedalus
+wrong: Phaethon
+wrong: Prometheus
+why: His father Daedalus built the wings to escape Crete and warned him to fly neither too low nor too high.
+source: Wikipedia: Icarus | https://en.wikipedia.org/wiki/Icarus

@@ -1,0 +1,8 @@
+question: Who ferries the souls of the dead across the river in Greek myth?
+answer: Charon
+wrong: Cerberus
+wrong: Hades
+wrong: Hermes
+why: Greeks placed a coin, an obol, with the dead to pay his fare. Cerberus is the three-headed dog at the gate.
+source: Theoi: Kharon | https://www.theoi.com/Khthonios/Kharon.html
+source: Theoi: Kerberos | https://www.theoi.com/Ther/KuonKerberos.html

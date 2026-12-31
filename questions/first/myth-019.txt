@@ -1,0 +1,9 @@
+question: In Irish folklore, whose wail warns that someone will soon die?
+answer: The banshee
+wrong: The leprechaun
+wrong: The selkie
+wrong: The púca
+why: Banshee comes from Irish bean sí, "woman of the fairy mound".
+source: Wiktionary: banshee | https://en.wiktionary.org/wiki/banshee
+source: Irish Myths: banshee definition | https://irishmyths.com/2022/12/24/banshee-definition/
+source: Wikipedia: Banshee | https://en.wikipedia.org/wiki/Banshee

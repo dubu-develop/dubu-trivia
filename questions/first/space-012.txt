@@ -1,0 +1,8 @@
+question: Who was the first person in space?
+answer: Yuri Gagarin
+wrong: Alan Shepard
+wrong: John Glenn
+wrong: Neil Armstrong
+why: Gagarin orbited Earth once in Vostok 1 on 12 April 1961, a flight of 108 minutes.
+source: NASA: First human in space | https://www.nasa.gov/image-article/april-1961-first-human-entered-space/
+source: Wikipedia: Yuri Gagarin | https://en.wikipedia.org/wiki/Yuri_Gagarin

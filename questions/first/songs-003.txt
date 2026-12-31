@@ -1,0 +1,7 @@
+question: Who sang "Like a Prayer" (1989)?
+answer: Madonna
+wrong: Cyndi Lauper
+wrong: Whitney Houston
+wrong: Janet Jackson
+why: Its music video caused such controversy that Pepsi cancelled an advertising deal with her.
+source: Wikipedia: Like a Prayer (song) | https://en.wikipedia.org/wiki/Like_a_Prayer_(song)

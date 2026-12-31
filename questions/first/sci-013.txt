@@ -1,0 +1,8 @@
+question: What is absolute zero in degrees Celsius?
+answer: −273.15 °C
+wrong: −100 °C
+wrong: −459.67 °C
+wrong: −373.15 °C
+why: −459.67 is absolute zero in Fahrenheit. At absolute zero particles have the least possible energy; it can be approached but never quite reached.
+source: NIST: Kelvin | https://www.nist.gov/si-redefinition/kelvin-introduction
+source: Wikipedia: Absolute zero | https://en.wikipedia.org/wiki/Absolute_zero

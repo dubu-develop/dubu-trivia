@@ -1,0 +1,9 @@
+question: What is the driest non-polar desert in the world?
+answer: Atacama
+wrong: Sahara
+wrong: Gobi
+wrong: Namib
+why: Some weather stations in Chile's Atacama have never recorded rain. NASA tests Mars rovers there.
+source: Discover Wildlife: Atacama Desert | https://www.discoverwildlife.com/environment/atacama-desert-chile-guide
+source: NASA: Atacama rover studies | https://www.nasa.gov/ames/arads
+source: Wikipedia: Atacama Desert | https://en.wikipedia.org/wiki/Atacama_Desert

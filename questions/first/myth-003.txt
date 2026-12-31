@@ -1,0 +1,9 @@
+question: Which jackal-headed Egyptian god watched over embalming?
+answer: Anubis
+wrong: Horus
+wrong: Thoth
+wrong: Sobek
+why: Jackals were seen around cemeteries, so a jackal god became the protector of the dead. Horus has a falcon's head and Thoth an ibis's.
+source: Rosicrucian Egyptian Museum: Anubis | https://egyptianmuseum.org/deities-anubis
+source: Rosicrucian Egyptian Museum: Horus | https://egyptianmuseum.org/deities-horus
+source: Wikipedia: Thoth | https://en.wikipedia.org/wiki/Thoth

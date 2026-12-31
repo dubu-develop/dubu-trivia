@@ -1,0 +1,8 @@
+question: What did Odin sacrifice to drink from the well of wisdom?
+answer: One of his eyes
+wrong: His right hand
+wrong: His horse
+wrong: His voice
+why: He gave the eye to Mímir, keeper of the well. It was the god Tyr who lost a hand, to the wolf Fenrir.
+source: Norse Mythology for Smart People: Odin's eye | https://norse-mythology.org/tales/why-odin-is-one-eyed/
+source: Wikipedia: Týr | https://en.wikipedia.org/wiki/T%C3%BDr

@@ -1,0 +1,9 @@
+question: On which planet is the Great Red Spot, a storm bigger than Earth?
+answer: Jupiter
+wrong: Saturn
+wrong: Neptune
+wrong: Mars
+why: Astronomers have followed today's spot since 1831. A spot seen from 1665 to 1713 was probably a different storm. The Great Red Spot has been shrinking.
+source: NASA: Jupiter facts | https://science.nasa.gov/jupiter/jupiter-facts/
+source: American Geophysical Union: Great Red Spot | https://news.agu.org/press-release/jupiters-great-red-spot-reborn-1800s/
+source: Wikipedia: Great Red Spot | https://en.wikipedia.org/wiki/Great_Red_Spot

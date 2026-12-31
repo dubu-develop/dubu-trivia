@@ -1,0 +1,8 @@
+question: What does DNA stand for?
+answer: Deoxyribonucleic acid
+wrong: Dinitrogen acid
+wrong: Deoxyribose nuclear acid
+wrong: Diribonucleic acid
+why: Watson and Crick described its double helix in 1953, helped by Photo 51, an X-ray image made by Rosalind Franklin and her student Raymond Gosling.
+source: NHGRI: DNA | https://www.genome.gov/genetics-glossary/Deoxyribonucleic-Acid-DNA
+source: Wikipedia: Photo 51 | https://en.wikipedia.org/wiki/Photo_51

@@ -1,0 +1,9 @@
+question: What is the hardest natural mineral on the Mohs scale?
+answer: Diamond
+wrong: Corundum
+wrong: Topaz
+wrong: Quartz
+why: Diamond scores 10. Corundum, the mineral that makes rubies and sapphires, is 9, yet diamond is about four times harder: the scale is a ranking, not even steps.
+source: Open University: Hardness | https://www.open.edu/openlearn/science-maths-technology/an-introduction-minerals-and-rocks-under-the-microscope/content-section-1.3.6
+source: Wikipedia: Mohs scale | https://en.wikipedia.org/wiki/Mohs_scale
+source: Wikipedia: Corundum | https://en.wikipedia.org/wiki/Corundum

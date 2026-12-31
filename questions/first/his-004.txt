@@ -1,0 +1,8 @@
+question: Who completed the first circumnavigation of the globe after Magellan was killed?
+answer: Juan Sebastián Elcano
+wrong: Francis Drake
+wrong: Vasco da Gama
+wrong: Amerigo Vespucci
+why: Magellan died in the Philippines in 1521. Elcano brought the one remaining ship, the Victoria, home to Spain in 1522 with 18 survivors.
+source: National Geographic: Elcano | https://www.nationalgeographic.com/history/history-magazine/article/this-man-was-actually-first-to-sail-around-the-world
+source: Wikipedia: Juan Sebastián Elcano | https://en.wikipedia.org/wiki/Juan_Sebasti%C3%A1n_Elcano

@@ -1,0 +1,7 @@
+question: Whose assassination in 1914 triggered the First World War?
+answer: Archduke Franz Ferdinand
+wrong: Tsar Nicholas II
+wrong: Kaiser Wilhelm II
+wrong: Otto von Bismarck
+why: Gavrilo Princip shot the heir to Austria-Hungary in Sarajevo, after the driver took a wrong turn right past him.
+source: Wikipedia: Assassination of Franz Ferdinand | https://en.wikipedia.org/wiki/Assassination_of_Archduke_Franz_Ferdinand

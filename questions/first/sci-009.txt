@@ -1,0 +1,8 @@
+question: Which unit measures force?
+answer: Newton
+wrong: Joule
+wrong: Watt
+wrong: Pascal
+why: One newton is the force that speeds up 1 kg by 1 metre per second every second, about the weight of a small apple.
+source: NIST: SI units of mass | https://www.nist.gov/pml/owm/si-units-mass
+source: Wikipedia: Newton (unit) | https://en.wikipedia.org/wiki/Newton_(unit)

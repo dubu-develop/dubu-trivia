@@ -1,0 +1,8 @@
+question: What is the largest country in Africa by area?
+answer: Algeria
+wrong: DR Congo
+wrong: Sudan
+wrong: Libya
+why: Algeria took the top spot in 2011, when South Sudan split off from Sudan.
+source: WorldAtlas: African countries by size | https://www.worldatlas.com/articles/the-countries-of-africa-by-size.html
+source: Wikipedia: List of African countries by area | https://en.wikipedia.org/wiki/List_of_African_countries_by_area

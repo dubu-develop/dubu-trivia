@@ -1,0 +1,9 @@
+question: Who introduced printing with movable type to Europe in the mid-1400s?
+answer: Johannes Gutenberg
+wrong: William Caxton
+wrong: Leonardo da Vinci
+wrong: Galileo Galilei
+why: Movable type came earlier in East Asia: Bi Sheng in China used clay type around 1040, and Korea printed with metal type by 1377.
+source: History.com: Printing Press | https://www.history.com/articles/printing-press
+source: University of Utah: Jikji | https://jikji.utah.edu/
+source: Wikipedia: Movable type | https://en.wikipedia.org/wiki/Movable_type

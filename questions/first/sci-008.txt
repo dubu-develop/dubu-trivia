@@ -1,0 +1,9 @@
+question: How many bones does a typical adult human have?
+answer: 206
+wrong: 186
+wrong: 226
+wrong: 236
+why: Babies are born with around 270 to 300 bones and bony parts. Many fuse as we grow, and the gaps between the skull bones close.
+source: Cleveland Clinic: Bones | https://my.clevelandclinic.org/health/body/25176-bones
+source: Cleveland Clinic: Baby bones | https://health.clevelandclinic.org/how-many-bones-does-a-baby-have
+source: Wikipedia: Human skeleton | https://en.wikipedia.org/wiki/Human_skeleton

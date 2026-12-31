@@ -1,0 +1,8 @@
+question: Who painted The Starry Night in 1889?
+answer: Vincent van Gogh
+wrong: Claude Monet
+wrong: Paul Gauguin
+wrong: Paul Cézanne
+why: He painted it by day in his studio at the asylum in Saint-Rémy-de-Provence, based on the view from his bedroom window.
+source: Mental Floss: Starry Night | https://www.mentalfloss.com/article/62621/11-things-you-didnt-know-about-starry-night
+source: Wikipedia: The Starry Night | https://en.wikipedia.org/wiki/The_Starry_Night

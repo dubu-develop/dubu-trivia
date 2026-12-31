@@ -1,0 +1,9 @@
+question: Which novel opens with "Call me Ishmael"?
+answer: Moby-Dick
+wrong: Robinson Crusoe
+wrong: Treasure Island
+wrong: The Old Man and the Sea
+why: Herman Melville's 1851 novel sold poorly in his lifetime and was only hailed as a classic decades after his death.
+source: Project Gutenberg: Moby-Dick | https://www.gutenberg.org/files/2701/2701-h/2701-h.htm
+source: The Life and Works of Herman Melville | https://www.melville.org/hmmoby.htm
+source: Wikipedia: Moby-Dick | https://en.wikipedia.org/wiki/Moby-Dick

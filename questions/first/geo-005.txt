@@ -1,0 +1,9 @@
+question: Measured from base to peak, which is the tallest mountain on Earth?
+answer: Mauna Kea
+wrong: Mount Everest
+wrong: K2
+wrong: Denali
+why: Mauna Kea rises about 10,200 m from the ocean floor, though only 4,207 m is above sea level. Everest is highest above sea level.
+source: NOAA: Highest point on Earth | https://oceanservice.noaa.gov/facts/highestpoint.html
+source: Guinness World Records: Tallest mountain | https://www.guinnessworldrecords.com/world-records/tallest-mountain
+source: Wikipedia: Mauna Kea | https://en.wikipedia.org/wiki/Mauna_Kea

@@ -1,0 +1,8 @@
+question: Which was the first self-governing country to give women the vote in national elections?
+answer: New Zealand
+wrong: Finland
+wrong: United States
+wrong: United Kingdom
+why: New Zealand did it in 1893, but women could not stand for parliament there until 1919. Finland gave women both rights in 1906.
+source: Te Puni Kōkiri, New Zealand | https://www.tpk.govt.nz/en/mo-te-puni-kokiri/our-stories-and-media/130-years-of-womens-suffrage-and-the-role-wahine-2
+source: Wikipedia: Timeline of women's suffrage | https://en.wikipedia.org/wiki/Timeline_of_women%27s_suffrage

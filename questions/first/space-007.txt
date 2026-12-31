@@ -1,0 +1,8 @@
+question: Which planet spins on its side, tilted about 98 degrees?
+answer: Uranus
+wrong: Neptune
+wrong: Saturn
+wrong: Venus
+why: A year on Uranus lasts 84 Earth years, so the tilt makes for long seasons: while one pole faces the Sun, the other side has a dark winter of 21 years.
+source: NASA: Uranus facts | https://science.nasa.gov/uranus/facts/
+source: Wikipedia: Uranus | https://en.wikipedia.org/wiki/Uranus

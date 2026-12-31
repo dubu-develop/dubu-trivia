@@ -1,0 +1,9 @@
+question: What is the Roman name for Zeus?
+answer: Jupiter
+wrong: Mars
+wrong: Saturn
+wrong: Neptune
+why: Saturn is the Roman match for Cronus, Zeus's father. The largest planet fittingly bears the king of the gods' name.
+source: Theoi: Zeus | https://www.theoi.com/Olympios/Zeus.html
+source: Theoi: Kronos | https://www.theoi.com/Titan/TitanKronos.html
+source: NASA: Jupiter facts | https://science.nasa.gov/jupiter/jupiter-facts/

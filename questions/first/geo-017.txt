@@ -1,0 +1,9 @@
+question: Which of these is one of only two landlocked countries in South America?
+answer: Paraguay
+wrong: Uruguay
+wrong: Ecuador
+wrong: Venezuela
+why: The other is Bolivia, which lost its coast to Chile in the War of the Pacific, begun in 1879, and still keeps a navy on Lake Titicaca.
+source: Geography Realm: Landlocked South America | https://www.geographyrealm.com/landlocked-countries-south-america/
+source: Wikipedia: Landlocked country | https://en.wikipedia.org/wiki/Landlocked_country
+source: Wikipedia: Bolivian Navy | https://en.wikipedia.org/wiki/Bolivian_Navy

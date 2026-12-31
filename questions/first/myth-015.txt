@@ -1,0 +1,9 @@
+question: Which religion was founded by Guru Nanak?
+answer: Sikhism
+wrong: Jainism
+wrong: Buddhism
+wrong: Zoroastrianism
+why: Guru Nanak was born in 1469 in Punjab. He was the first of ten Sikh Gurus.
+source: UCLA: Guru Nanak | https://southasia.ucla.edu/religions/gurus-saints/guru-nanak
+source: Wikipedia: Guru Nanak | https://en.wikipedia.org/wiki/Guru_Nanak
+source: Wikipedia: Sikhism | https://en.wikipedia.org/wiki/Sikhism

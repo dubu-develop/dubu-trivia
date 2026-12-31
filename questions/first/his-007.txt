@@ -1,0 +1,9 @@
+question: In which year did humans first land on the Moon?
+answer: 1969
+wrong: 1967
+wrong: 1971
+wrong: 1965
+why: Apollo 11 landed on 20 July 1969. Twelve people walked on the Moon between 1969 and 1972.
+source: NASA: Apollo 11 | https://www.nasa.gov/mission/apollo-11/
+source: NASA: Moon Walkers | https://science.nasa.gov/moon/moon-walkers/
+source: Wikipedia: People who walked on the Moon | https://en.wikipedia.org/wiki/List_of_people_who_have_walked_on_the_Moon

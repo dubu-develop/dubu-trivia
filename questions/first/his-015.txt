@@ -1,0 +1,9 @@
+question: Which emperor first unified China and was buried with the Terracotta Army?
+answer: Qin Shi Huang
+wrong: Kublai Khan
+wrong: Emperor Wu of Han
+wrong: Puyi
+why: The name China probably goes back to his Qin dynasty. Farmers digging a well found the army in 1974.
+source: National Geographic: Emperor Qin | https://www.nationalgeographic.com/history/article/emperor-qin
+source: American Heritage Dictionary: China | https://ahdictionary.com/word/search.html?q=China
+source: Wikipedia: Names of China | https://en.wikipedia.org/wiki/Names_of_China

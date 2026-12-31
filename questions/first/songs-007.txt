@@ -1,0 +1,8 @@
+question: Who first recorded "What a Wonderful World" (1967)?
+answer: Louis Armstrong
+wrong: Frank Sinatra
+wrong: Nat King Cole
+wrong: Ray Charles
+why: It barely sold in the US at first but topped the UK charts. The 1987 film Good Morning, Vietnam made it a US hit two decades later.
+source: Louis Armstrong House Museum | https://www.louisarmstronghouse.org/news/50-years-wonderful-world/
+source: Wikipedia: What a Wonderful World | https://en.wikipedia.org/wiki/What_a_Wonderful_World

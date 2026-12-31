@@ -1,0 +1,9 @@
+question: Which city did the Beatles come from?
+answer: Liverpool
+wrong: Manchester
+wrong: London
+wrong: Birmingham
+why: They honed their act playing long nights in Hamburg clubs before fame, and performed at Liverpool's Cavern Club nearly 300 times.
+source: Wikipedia: The Beatles | https://en.wikipedia.org/wiki/The_Beatles
+source: The Cavern Club | https://www.cavernclub.com/?p=1052
+source: Ultimate Classic Rock | https://ultimateclassicrock.com/beatles-cavern-club/

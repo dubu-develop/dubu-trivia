@@ -1,0 +1,9 @@
+question: Which two countries share the world's longest international border?
+answer: Canada and the United States
+wrong: Russia and Kazakhstan
+wrong: Chile and Argentina
+wrong: China and Mongolia
+why: It runs for about 8,900 km in two parts, because Alaska's border with Canada is separate from the main one.
+source: WorldAtlas: Longest land borders | https://www.worldatlas.com/articles/countries-with-the-longest-land-borders.html
+source: Wikipedia: Canada–United States border | https://en.wikipedia.org/wiki/Canada%E2%80%93United_States_border
+source: Wikipedia: Kazakhstan–Russia border | https://en.wikipedia.org/wiki/Kazakhstan%E2%80%93Russia_border

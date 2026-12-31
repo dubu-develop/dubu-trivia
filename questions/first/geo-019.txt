@@ -1,0 +1,9 @@
+question: What is the largest desert in the world?
+answer: Antarctica
+wrong: Sahara
+wrong: Arabian Desert
+wrong: Gobi
+why: A desert is defined by low precipitation, not heat. The Sahara is the largest hot desert.
+source: Guinness World Records: Largest desert | https://www.guinnessworldrecords.com/world-records/largest-desert-(cold)
+source: Discover Wildlife: Largest desert | https://www.discoverwildlife.com/environment/largest-desert-in-the-world
+source: Wikipedia: Desert | https://en.wikipedia.org/wiki/Desert

@@ -1,0 +1,8 @@
+question: In the word "nightmare", what was the original "mare"?
+answer: A goblin that sat on sleepers' chests
+wrong: A female horse
+wrong: The darkness
+wrong: The sea
+why: Old English mære was a spirit thought to cause bad dreams by pressing on people as they slept. It has nothing to do with horses.
+source: American Heritage Dictionary: nightmare | https://ahdictionary.com/word/search.html?q=nightmare
+source: Wikipedia: Mare (folklore) | https://en.wikipedia.org/wiki/Mare_(folklore)

@@ -1,0 +1,9 @@
+question: Which is the largest ocean?
+answer: Pacific
+wrong: Atlantic
+wrong: Indian
+wrong: Arctic
+why: The Pacific covers about a third of Earth's surface, more than all the land put together.
+source: NOAA: Biggest ocean | https://oceanservice.noaa.gov/facts/biggestocean.html
+source: NOAA Ocean Exploration: Pacific size | https://oceanexplorer.noaa.gov/facts/pacific-size.html
+source: Wikipedia: Pacific Ocean | https://en.wikipedia.org/wiki/Pacific_Ocean

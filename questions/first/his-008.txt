@@ -1,0 +1,8 @@
+question: Who wrote the Ninety-five Theses in 1517?
+answer: Martin Luther
+wrong: John Calvin
+wrong: Erasmus
+wrong: Jan Hus
+why: His protest against selling indulgences spread fast thanks to the printing press and set off the Protestant Reformation.
+source: History.com: The 95 Theses | https://www.history.com/articles/martin-luther-and-the-95-theses
+source: Wikipedia: Ninety-five Theses | https://en.wikipedia.org/wiki/Ninety-five_Theses

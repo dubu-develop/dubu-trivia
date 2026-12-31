@@ -1,0 +1,8 @@
+question: "Kindergarten" was borrowed into English from which language?
+answer: German
+wrong: Dutch
+wrong: Danish
+wrong: Swedish
+why: It means "children's garden". Friedrich Fröbel coined it in 1840 for his school where children grew like plants.
+source: American Heritage Dictionary: kindergarten | https://ahdictionary.com/word/search.html?q=kindergarten
+source: Wikipedia: Kindergarten | https://en.wikipedia.org/wiki/Kindergarten

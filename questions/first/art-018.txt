@@ -1,0 +1,9 @@
+question: Whose Eras Tour ended in 2024 as the highest-grossing concert tour up to then?
+answer: Taylor Swift
+wrong: Beyoncé
+wrong: Ed Sheeran
+wrong: Coldplay
+why: It grossed over 2 billion US dollars across 149 shows, and was the first tour to pass even 1 billion.
+source: Guinness World Records | https://www.guinnessworldrecords.com/world-records/69631-highest-grossing-music-tour
+source: Euronews | https://www.euronews.com/2024/12/10/data-shows-taylor-swifts-eras-tour-ends-by-shattering-own-record
+source: Wikipedia: The Eras Tour | https://en.wikipedia.org/wiki/The_Eras_Tour

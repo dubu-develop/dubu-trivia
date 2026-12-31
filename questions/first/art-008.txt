@@ -1,0 +1,8 @@
+question: Which family of instruments does the saxophone belong to?
+answer: Woodwind
+wrong: Brass
+wrong: Percussion
+wrong: Strings
+why: Although it is made of brass, it makes sound with a reed like a clarinet. Adolphe Sax invented it in the 1840s.
+source: Music Rising, Tulane University | https://musicrising.tulane.edu/discover/instruments/saxophone/
+source: Wikipedia: Saxophone | https://en.wikipedia.org/wiki/Saxophone

@@ -1,0 +1,9 @@
+question: What is the name of the Aztec feathered serpent god?
+answer: Quetzalcoatl
+wrong: Huitzilopochtli
+wrong: Tlaloc
+wrong: Tezcatlipoca
+why: The name joins quetzal, a bird with brilliant green feathers, and coatl, "snake".
+source: Yale-New Haven Teachers Institute | https://teachersinstitute.yale.edu/curriculum/units/1999/2/99.02.03/7
+source: Online Nahuatl Dictionary: quetzalcoatl | https://nahuatl.wired-humanities.org/content/quetzalcoatl
+source: Wikipedia: Quetzalcoatl | https://en.wikipedia.org/wiki/Quetzalcoatl

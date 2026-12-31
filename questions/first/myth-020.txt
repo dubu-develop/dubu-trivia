@@ -1,0 +1,9 @@
+question: Which Greek goddess was born from the foam of the sea?
+answer: Aphrodite
+wrong: Athena
+wrong: Artemis
+wrong: Hera
+why: Athena had an odder birth: she sprang fully armed from Zeus's head. Botticelli painted Aphrodite's arrival as The Birth of Venus.
+source: Theoi: Aphrodite | https://www.theoi.com/Olympios/Aphrodite.html
+source: Theoi: Athena | https://www.theoi.com/Olympios/Athena.html
+source: Uffizi Galleries: Birth of Venus | https://www.uffizi.it/en/artworks/birth-of-venus

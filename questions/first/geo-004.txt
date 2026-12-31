@@ -1,0 +1,9 @@
+question: Counting overseas territories, which country spans the most time zones?
+answer: France
+wrong: Russia
+wrong: United States
+wrong: China
+why: France's territories, from French Polynesia in the east Pacific to Wallis and Futuna in the west, give it 12 time zones. Russia has 11.
+source: timeanddate.com: Time zones in France | https://www.timeanddate.com/time/zone/france
+source: timeanddate.com: Time zones in Russia | https://www.timeanddate.com/time/zone/russia
+source: Wikipedia: List of time zones by country | https://en.wikipedia.org/wiki/List_of_time_zones_by_country

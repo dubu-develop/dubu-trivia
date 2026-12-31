@@ -1,0 +1,8 @@
+question: Which country does the band BTS come from?
+answer: South Korea
+wrong: Japan
+wrong: China
+wrong: Thailand
+why: Their 2020 single "Dynamite" made them the first all-South Korean act to top the US Billboard Hot 100.
+source: The Korea Times | https://www.koreatimes.co.kr/entertainment/k-pop/20200901/with-dynamite-bts-becomes-first-korean-group-to-top-billboard-hot-100
+source: Wikipedia: Dynamite (BTS song) | https://en.wikipedia.org/wiki/Dynamite_(BTS_song)

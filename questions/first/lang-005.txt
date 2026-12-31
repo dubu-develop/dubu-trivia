@@ -1,0 +1,7 @@
+question: Which language is written with hiragana, katakana and kanji?
+answer: Japanese
+wrong: Korean
+wrong: Chinese
+wrong: Thai
+why: Kanji are characters borrowed from Chinese. Hiragana handles grammar endings, and katakana is mostly for foreign words.
+source: Wikipedia: Japanese writing system | https://en.wikipedia.org/wiki/Japanese_writing_system

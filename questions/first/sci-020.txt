@@ -1,0 +1,8 @@
+question: How many hearts does an octopus have?
+answer: Three
+wrong: One
+wrong: Two
+wrong: Five
+why: Two pump blood through the gills and one to the rest of the body. Their blood is blue because it uses copper-based hemocyanin.
+source: BBC Science Focus: Octopus hearts | https://www.sciencefocus.com/nature/why-does-an-octopus-have-more-than-one-heart
+source: Wikipedia: Octopus | https://en.wikipedia.org/wiki/Octopus

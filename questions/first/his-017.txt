@@ -1,0 +1,9 @@
+question: Where did Napoleon suffer his final defeat in 1815?
+answer: Waterloo
+wrong: Austerlitz
+wrong: Trafalgar
+wrong: Leipzig
+why: Waterloo is in present-day Belgium. Austerlitz was one of his greatest victories, and Trafalgar was a naval battle.
+source: History.com: Battle of Waterloo | https://www.history.com/articles/battle-of-waterloo
+source: Wikipedia: Battle of Austerlitz | https://en.wikipedia.org/wiki/Battle_of_Austerlitz
+source: Wikipedia: Battle of Trafalgar | https://en.wikipedia.org/wiki/Battle_of_Trafalgar
