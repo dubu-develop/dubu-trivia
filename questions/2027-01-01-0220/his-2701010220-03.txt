@@ -1,0 +1,7 @@
+question: To which city was the Titanic sailing when it sank?
+answer: New York
+wrong: Boston
+wrong: Halifax
+wrong: Philadelphia
+why: It was the ship's maiden voyage, from Southampton with stops in France and Ireland. The wreck was located only in 1985.
+source: Royal Museums Greenwich | https://www.rmg.co.uk/stories/maritime-history/rms-titanic-facts

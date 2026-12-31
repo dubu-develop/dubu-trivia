@@ -1,0 +1,7 @@
+question: Which country gave the Statue of Liberty to the United States?
+answer: France
+wrong: Italy
+wrong: Britain
+wrong: Greece
+why: Gustave Eiffel, known for the tower in Paris, designed its inner framework. The skin is hammered copper.
+source: History.com | https://www.history.com/articles/statue-of-liberty

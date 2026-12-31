@@ -1,0 +1,7 @@
+question: Which product did Gandhi make from seawater in 1930 to defy a British law?
+answer: Salt
+wrong: Soap
+wrong: Dye
+wrong: Glass
+why: The law forbade Indians to collect or sell it. Gandhi walked some 240 miles to the coast at Dandi to break it.
+source: History.com | https://www.history.com/articles/salt-march

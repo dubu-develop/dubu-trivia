@@ -1,0 +1,8 @@
+question: On which island was Nelson Mandela imprisoned from 1964 to 1982?
+answer: Robben Island
+wrong: Gorée Island
+wrong: Saint Helena
+wrong: Bird Island
+why: It lies off Cape Town. In 1993 Mandela shared the Nobel Peace Prize with F. W. de Klerk, the president who had released him.
+source: The Nobel Prize | https://www.nobelprize.org/prizes/peace/1993/mandela/facts/
+source: The Nobel Prize, biography | https://www.nobelprize.org/prizes/peace/1993/mandela/biographical/

@@ -1,0 +1,7 @@
+question: Which people built the city of Chichen Itza in Mexico?
+answer: The Maya
+wrong: The Aztecs
+wrong: The Olmecs
+wrong: The Zapotecs
+why: The name means “at the mouth of the well of the Itza”. A large natural well at the site was used for ceremonies.
+source: History.com | https://www.history.com/articles/chichen-itza

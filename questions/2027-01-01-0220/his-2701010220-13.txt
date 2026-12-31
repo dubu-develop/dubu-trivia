@@ -1,0 +1,7 @@
+question: Which empire captured Constantinople in 1453?
+answer: The Ottoman Empire
+wrong: The Mongol Empire
+wrong: The Persian Empire
+wrong: The Holy Roman Empire
+why: Sultan Mehmed II led the attack and made the city his new capital. It ended the Byzantine Empire after about 1,000 years.
+source: History.com | https://www.history.com/articles/ottoman-empire

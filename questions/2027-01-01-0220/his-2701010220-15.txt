@@ -1,0 +1,7 @@
+question: What was Ghana called before its independence in 1957?
+answer: Gold Coast
+wrong: Ivory Coast
+wrong: Upper Volta
+wrong: Bechuanaland
+why: Kwame Nkrumah became its prime minister, and the country was an inspiration to independence movements across the continent.
+source: BBC News | https://www.bbc.co.uk/news/world-africa-13433790

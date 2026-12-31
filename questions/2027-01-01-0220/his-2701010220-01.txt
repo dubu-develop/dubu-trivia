@@ -1,0 +1,7 @@
+question: Which Norwegian explorer beat Robert Falcon Scott to the South Pole?
+answer: Roald Amundsen
+wrong: Fridtjof Nansen
+wrong: Otto Sverdrup
+wrong: Thor Heyerdahl
+why: Scott's party arrived in January 1912 to find that they had lost the race. All five men died on the way back.
+source: Royal Museums Greenwich | https://www.rmg.co.uk/stories/maritime-history/captain-robert-falcon-scott

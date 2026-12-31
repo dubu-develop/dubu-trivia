@@ -1,0 +1,7 @@
+question: On which ship did Charles Darwin make a five-year voyage?
+answer: HMS Beagle
+wrong: HMS Endeavour
+wrong: HMS Challenger
+wrong: HMS Erebus
+why: Darwin was there as a naturalist and as company for the captain, Robert FitzRoy.
+source: Natural History Museum, London | https://www.nhm.ac.uk/discover/charles-darwin-most-famous-biologist.html

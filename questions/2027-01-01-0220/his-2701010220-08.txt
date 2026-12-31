@@ -1,0 +1,7 @@
+question: Mansa Musa, famed for his gold, ruled which African empire?
+answer: Mali
+wrong: Ethiopia
+wrong: Benin
+wrong: Great Zimbabwe
+why: On a pilgrimage to Mecca in 1324, Mansa Musa gave away so much gold in Cairo that its value in Egypt fell for years.
+source: National Geographic Education | https://education.nationalgeographic.org/resource/mansa-musa-musa-i-mali/

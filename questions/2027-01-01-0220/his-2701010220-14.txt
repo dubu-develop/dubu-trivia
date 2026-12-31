@@ -1,0 +1,7 @@
+question: The Meiji Restoration of 1868 ended the rule of the shoguns in which country?
+answer: Japan
+wrong: China
+wrong: Korea
+wrong: Vietnam
+why: The Tokugawa shoguns had held power since 1603 from Edo, the city now called Tokyo.
+source: History.com | https://www.history.com/articles/meiji-restoration

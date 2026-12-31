@@ -1,0 +1,7 @@
+question: What did the Green Belt Movement of Wangari Maathai encourage women in Kenya to do?
+answer: Plant trees
+wrong: Dig wells
+wrong: Breed cattle
+wrong: Build schools
+why: The idea spread to other African countries, and more than thirty million trees were planted. Maathai won the 2004 Nobel Peace Prize.
+source: The Nobel Prize | https://www.nobelprize.org/prizes/peace/2004/maathai/facts/

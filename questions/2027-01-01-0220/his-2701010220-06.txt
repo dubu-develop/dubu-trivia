@@ -1,0 +1,7 @@
+question: Which war was ended by the Peace of Westphalia in 1648?
+answer: The Thirty Years' War
+wrong: The Seven Years' War
+wrong: The War of the Spanish Succession
+wrong: The Great Northern War
+why: It had begun in Prague, where angry Bohemian nobles threw the emperor's representatives out of a castle window.
+source: History.com | https://www.history.com/articles/thirty-years-war

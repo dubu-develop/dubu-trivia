@@ -1,0 +1,8 @@
+question: From which country did Haiti win its independence in 1804?
+answer: France
+wrong: Spain
+wrong: Britain
+wrong: Portugal
+why: Haiti then had to pay compensation for the former slave owners, a debt that was not cleared until 1947.
+source: US Office of the Historian | https://history.state.gov/countries/haiti
+source: BBC News | https://www.bbc.co.uk/news/world-latin-america-19548810

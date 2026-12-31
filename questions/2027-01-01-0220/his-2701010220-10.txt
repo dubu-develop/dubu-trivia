@@ -1,0 +1,7 @@
+question: From which country did the United States buy Alaska in 1867?
+answer: Russia
+wrong: Britain
+wrong: Canada
+wrong: Denmark
+why: The price was 7.2 million dollars. The Secretary of State, William H. Seward, negotiated the deal.
+source: US National Archives | https://www.archives.gov/milestone-documents/check-for-the-purchase-of-alaska

@@ -1,0 +1,7 @@
+question: What did the sight of the battlefield of Solferino lead Henry Dunant to found?
+answer: The Red Cross
+wrong: The Salvation Army
+wrong: The League of Nations
+wrong: The Boy Scouts
+why: The Swiss businessman organised aid there on the spot in 1859. The International Committee followed in 1863 and the Geneva Convention a year later.
+source: The Nobel Prize | https://www.nobelprize.org/prizes/peace/1901/dunant/facts/
